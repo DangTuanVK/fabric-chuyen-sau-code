@@ -1,0 +1,15 @@
+Ngăn xếp 1:
+  core/ledger/kvledger/txmgmt/txmgr.(*txSimulator).SetState          core/ledger/kvledger/txmgmt/txmgr/tx_simulator.go:37
+  core/chaincode.(*Handler).putState                                 core/chaincode/handler.go:1151
+  core/chaincode.(*Handler).HandlePutState                           core/chaincode/handler.go:1130
+  core/chaincode.(*Handler).HandleTransaction                        core/chaincode/handler.go:295
+  created by core/chaincode.(*Handler).handleMessageReadyState       core/chaincode/handler.go:201
+Ngăn xếp 2:
+  core/handlers/endorsement/builtin.(*DefaultEndorsement).Endorse    core/handlers/endorsement/builtin/default_endorsement.go:35
+  core/endorser.(*PluginEndorser).EndorseWithPlugin                  core/endorser/plugin_endorser.go:165
+  core/endorser.(*Endorser).ProcessProposalSuccessfullyOrError       core/endorser/endorser.go:462
+  core/endorser.(*Endorser).ProcessProposal                          core/endorser/endorser.go:350
+  core/handlers/auth/filter.(*timewindowCheckFilter).ProcessProposal core/handlers/auth/filter/timewindow.go:68
+  core/handlers/auth/filter.(*expirationCheckFilter).ProcessProposal core/handlers/auth/filter/expiration.go:61
+  core/handlers/auth/filter.(*filter).ProcessProposal                core/handlers/auth/filter/filter.go:32
+  internal/peer/node.serve.unaryGrpcLimiter.func13                   internal/peer/node/grpc_limiters.go:56

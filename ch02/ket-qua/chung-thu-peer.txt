@@ -1,0 +1,23 @@
+Chứng thư của peer (signcerts/):
+  Signature Algorithm: ecdsa-with-SHA256
+  Issuer: C=US, ST=California, L=San Francisco, O=org1.example.com, CN=ca.org1.example.com
+  Not Before: Dec 18 22:27:00 2026 GMT
+  Not After : Dec 15 22:27:00 2036 GMT
+  Subject: C=US, ST=California, L=San Francisco, OU=peer, CN=peer0.org1.example.com
+  Public Key Algorithm: id-ecPublicKey
+  ASN1 OID: prime256v1
+  NIST CURVE: P-256
+  X509v3 Key Usage: critical
+  Digital Signature
+  X509v3 Basic Constraints: critical
+  CA:FALSE
+  X509v3 Authority Key Identifier: 
+  E6:D3:C8:C0:32:9B:D5:E7:FB:F2:84:13:87:00:EF:43:7A:D5:3F:D2:7F:3E:17:71:22:65:11:83:5B:19:2E:56
+Chứng thư của CA (cacerts/):
+  Subject: C=US, ST=California, L=San Francisco, O=org1.example.com, CN=ca.org1.example.com
+  X509v3 Key Usage: critical
+  Digital Signature, Key Encipherment, Certificate Sign, CRL Sign
+  X509v3 Basic Constraints: critical
+  CA:TRUE
+  X509v3 Subject Key Identifier: 
+  E6:D3:C8:C0:32:9B:D5:E7:FB:F2:84:13:87:00:EF:43:7A:D5:3F:D2:7F:3E:17:71:22:65:11:83:5B:19:2E:56

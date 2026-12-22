@@ -1,0 +1,7 @@
+SHA-256('kenh6')[24:] = cc1c9d68be76be19, varint = 3660, 3660 mod 3 + 1 = 1
+nút 1: 09:23:50.775 run: This node is picked to start campaign channel=kenh6 node=1
+nút 1: 09:23:51.777 becomeLeader: 1 became leader at term 2 channel=kenh6 node=1
+nút 1: 09:23:51.777 run: Raft leader changed: 0 -> 1 channel=kenh6 node=1
+nút 1: 09:23:51.777 run: Start accepting requests as Raft leader at block [0] channel=kenh6 node=1
+nút 2: 09:23:51.777 run: Raft leader changed: 0 -> 1 channel=kenh6 node=2
+nút 3: 09:23:51.777 run: Raft leader changed: 0 -> 1 channel=kenh6 node=3

@@ -1,0 +1,27 @@
+/Channel/Admins                            ImplicitMeta: MAJORITY Admins
+/Channel/Readers                           ImplicitMeta: ANY Readers
+/Channel/Writers                           ImplicitMeta: ANY Writers
+/Channel/Application/Admins                ImplicitMeta: MAJORITY Admins
+/Channel/Application/Endorsement           ImplicitMeta: MAJORITY Endorsement
+/Channel/Application/LifecycleEndorsement  ImplicitMeta: MAJORITY Endorsement
+/Channel/Application/Readers               ImplicitMeta: ANY Readers
+/Channel/Application/Writers               ImplicitMeta: ANY Writers
+/Channel/Application/Org1MSP/Admins        Signature: OutOf(1, 'Org1MSP.admin')
+/Channel/Application/Org1MSP/Endorsement   Signature: OutOf(1, 'Org1MSP.peer')
+/Channel/Application/Org1MSP/Readers       Signature: OutOf(1, 'Org1MSP.admin', 'Org1MSP.peer', 'Org1MSP.client')
+/Channel/Application/Org1MSP/Writers       Signature: OutOf(1, 'Org1MSP.admin', 'Org1MSP.client')
+/Channel/Application/Org2MSP/Admins        Signature: OutOf(1, 'Org2MSP.admin')
+/Channel/Application/Org2MSP/Endorsement   Signature: OutOf(1, 'Org2MSP.peer')
+/Channel/Application/Org2MSP/Readers       Signature: OutOf(1, 'Org2MSP.admin', 'Org2MSP.peer', 'Org2MSP.client')
+/Channel/Application/Org2MSP/Writers       Signature: OutOf(1, 'Org2MSP.admin', 'Org2MSP.client')
+/Channel/Application/Org3MSP/Admins        Signature: OutOf(1, 'Org3MSP.admin')
+/Channel/Application/Org3MSP/Endorsement   Signature: OutOf(1, 'Org3MSP.peer')
+/Channel/Application/Org3MSP/Readers       Signature: OutOf(1, 'Org3MSP.admin', 'Org3MSP.peer', 'Org3MSP.client')
+/Channel/Application/Org3MSP/Writers       Signature: OutOf(1, 'Org3MSP.admin', 'Org3MSP.client')
+/Channel/Orderer/Admins                    ImplicitMeta: MAJORITY Admins
+/Channel/Orderer/BlockValidation           ImplicitMeta: ANY Writers
+/Channel/Orderer/Readers                   ImplicitMeta: ANY Readers
+/Channel/Orderer/Writers                   ImplicitMeta: ANY Writers
+/Channel/Orderer/OrdererOrg/Admins         Signature: OutOf(1, 'OrdererMSP.admin')
+/Channel/Orderer/OrdererOrg/Readers        Signature: OutOf(1, 'OrdererMSP.member')
+/Channel/Orderer/OrdererOrg/Writers        Signature: OutOf(1, 'OrdererMSP.member')

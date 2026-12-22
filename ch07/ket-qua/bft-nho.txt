@@ -1,0 +1,23 @@
+Kịch bản 1: Q = 3, lãnh đạo chia 2 và 1
+  n = 4, Q = 3; lãnh đạo gửi: nút 2 nhận A, nút 3 nhận A, nút 4 nhận B
+  nút 2: đủ phiếu prepare, quyết định: A
+  nút 3: đủ phiếu prepare, quyết định: A
+  nút 4: không đủ phiếu prepare, quyết định: không
+  kết luận: các nút đã quyết định đều chọn A
+Kịch bản 2: Q = 3, lãnh đạo gửi ba đề xuất khác nhau
+  n = 4, Q = 3; lãnh đạo gửi: nút 2 nhận A, nút 3 nhận B, nút 4 nhận C
+  nút 2: không đủ phiếu prepare, quyết định: không
+  nút 3: không đủ phiếu prepare, quyết định: không
+  nút 4: không đủ phiếu prepare, quyết định: không
+  kết luận: không nút nào quyết định, cần đổi view
+Kịch bản 3: ngưỡng quá bán như Raft (Q = 2 với phiếu của mình và của lãnh đạo), lãnh đạo chia 2 và 1
+  n = 4, Q = 2; lãnh đạo gửi: nút 2 nhận A, nút 3 nhận A, nút 4 nhận B
+  nút 2: đủ phiếu prepare, quyết định: A
+  nút 3: đủ phiếu prepare, quyết định: A
+  nút 4: đủ phiếu prepare, quyết định: B
+  kết luận: hai nút trung thực quyết định khác nhau, mất an toàn
+Giao tối thiểu của hai tập Q nút trong n nút là 2Q - n:
+  n = 4, f = 1, Q = 3: 2Q - n = 2; lớn hơn f, luôn có một nút trung thực chung
+  n = 4, f = 1, Q = 2: 2Q - n = 0; không lớn hơn f, phần giao có thể toàn nút gian dối
+  n = 7, f = 2, Q = 5: 2Q - n = 3; lớn hơn f, luôn có một nút trung thực chung
+  n = 6, f = 1, Q = 4: 2Q - n = 2; lớn hơn f, luôn có một nút trung thực chung

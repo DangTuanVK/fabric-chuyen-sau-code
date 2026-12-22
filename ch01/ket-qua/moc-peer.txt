@@ -1,0 +1,10 @@
+05:32:01.780  serve -> Starting peer:
+05:32:01.782  serve -> Starting peer with TLS enabled
+05:32:01.797  DeploySysCC -> deploying system chaincode 'cscc'
+05:32:01.797  DeploySysCC -> deploying system chaincode 'qscc'
+05:32:01.797  DeploySysCC -> deploying system chaincode '_lifecycle'
+05:32:01.797  serve -> Deployed system chaincodes
+05:32:01.797  serve -> Discovery service activated
+05:32:01.797  serve -> Started peer with ID=[peer0.org1.example.com], network ID=[dev], address=[127.0.0.1:17051]
+05:32:01.798  serve -> Starting peer with Gateway enabled
+05:32:09.808  JoinChan -> Joining gossip network of channel mangthu with 1 organizations

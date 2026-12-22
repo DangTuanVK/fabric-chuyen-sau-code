@@ -1,0 +1,7 @@
+05:32:01.778  initializeServerConfig -> Starting orderer with TLS enabled
+05:32:01.781  Main -> Starting without a system channel
+05:32:01.782  Main -> Beginning to serve requests
+05:32:06.752  Start -> Starting Raft node channel=mangthu node=1
+05:32:07.752  becomeLeader -> 1 became leader at term 2 channel=mangthu node=1
+05:32:07.753  run -> Raft leader changed: 0 -> 1 channel=mangthu node=1
+05:32:07.753  run -> Start accepting requests as Raft leader at block [0] channel=mangthu node=1

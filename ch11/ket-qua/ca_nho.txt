@@ -1,0 +1,16 @@
+== maxenrollments: giá trị xin khi đăng ký -> giá trị ghi cho định danh ==
+  CA = -1, xin = -1 -> -1
+  CA = -1, xin =  0 -> -1
+  CA = -1, xin =  2 -> 2
+  CA = -1, xin =  5 -> 5
+  CA =  0, xin = -1 -> lỗi: CA tắt đăng ký
+  CA =  0, xin =  0 -> lỗi: CA tắt đăng ký
+  CA =  0, xin =  2 -> lỗi: CA tắt đăng ký
+  CA =  0, xin =  5 -> lỗi: CA tắt đăng ký
+  CA =  3, xin = -1 -> lỗi: xin không giới hạn khi CA có trần
+  CA =  3, xin =  0 -> 3
+  CA =  3, xin =  2 -> 2
+  CA =  3, xin =  5 -> lỗi: vượt trần của CA
+== Hạn chứng thư ==
+  CA gốc tạo 01/01/2025, hạn 131400 giờ = 5475 ngày -> hết hạn 29/12/2039
+  chứng thư cấp 01/07/2039, hạn 8760 giờ -> 30/06/2040; cắt về hạn CA: 29/12/2039

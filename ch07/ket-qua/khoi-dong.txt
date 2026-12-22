@@ -1,0 +1,9 @@
+bốn nút có mã số 1, 2, 3, 4; view 0; lãnh đạo = nút thứ (0 mod 4) trong danh sách đã sắp = nút 1
+nút 1: 13:38:13.932 ChangeRole: Changing to leader role, current view: 0, current leader: 1 channel=kenh7
+nút 1: 13:38:13.932 startView: Starting view with number 0, sequence 1, and decisions 0 channel=kenh7
+nút 2: 13:38:13.954 ChangeRole: Changing to follower role, current view: 0, current leader: 1 channel=kenh7
+nút 2: 13:38:13.954 startView: Starting view with number 0, sequence 1, and decisions 0 channel=kenh7
+nút 3: 13:38:13.978 ChangeRole: Changing to follower role, current view: 0, current leader: 1 channel=kenh7
+nút 3: 13:38:13.978 startView: Starting view with number 0, sequence 1, and decisions 0 channel=kenh7
+nút 4: 13:38:14.002 ChangeRole: Changing to follower role, current view: 0, current leader: 1 channel=kenh7
+nút 4: 13:38:14.002 startView: Starting view with number 0, sequence 1, and decisions 0 channel=kenh7

@@ -1,0 +1,9 @@
+peer:
+ Version: v3.1.5
+ Commit SHA: 86c1172be
+
+
+orderer:
+ Version: v3.1.5
+ Commit SHA: 86c1172be
+

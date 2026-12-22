@@ -1,0 +1,5 @@
+KETQUA khả năng kênh V2_0 -> MSPVersion=3, bị từ chối vì phiên bản=false; ProposeMSP(IDEMIX, cấu hình rỗng): qua bước kiểm phiên bản, dừng trong Setup: unexpected condition, BCCSP did not return the expected *bccsp.IdemixIssuerPublicKeyImporterError
+KETQUA khả năng kênh V3_0 -> MSPVersion=4, bị từ chối vì phiên bản=true; ProposeMSP(IDEMIX, cấu hình rỗng): creating the MSP manager failed: Invalid *IdemixNewOpts. Version not recognized [4]
+--- PASS: TestSachIdemixTrenKenhV30
+PASS
+ok  	github.com/hyperledger/fabric/common/channelconfig

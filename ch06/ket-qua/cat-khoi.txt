@@ -1,0 +1,30 @@
+a) 25 thông điệp nhỏ gửi liền nhau:
+    25 lần: SUCCESS
+  +  442 ms  gửi 25 phong bì nhãn a tới 127.0.0.1:17110, mỗi phong bì 1048 byte, xong lúc +453 ms
+  +  449 ms  khối 1: 10 giao dịch, 10536 byte, từ a-0000 tới a-0009
+  +  452 ms  khối 2: 10 giao dịch, 10536 byte, từ a-0010 tới a-0019
+  + 2454 ms  khối 3: 5 giao dịch, 5266 byte, từ a-0020 tới a-0024
+b) 3 thông điệp nhỏ:
+    3 lần: SUCCESS
+  +  442 ms  gửi 3 phong bì nhãn b tới 127.0.0.1:17110, mỗi phong bì 1049 byte, xong lúc +445 ms
+  + 2446 ms  khối 4: 3 giao dịch, 3162 byte, từ b-0000 tới b-0002
+c) 5 thông điệp 6.000 byte (PreferredMaxBytes = 20.480):
+    5 lần: SUCCESS
+  +  442 ms  gửi 5 phong bì nhãn c tới 127.0.0.1:17110, mỗi phong bì 6951 byte, xong lúc +445 ms
+  +  447 ms  khối 5: 2 giao dịch, 13911 byte, từ c-0000 tới c-0001
+  +  447 ms  khối 6: 2 giao dịch, 13911 byte, từ c-0002 tới c-0003
+  + 2445 ms  khối 7: 1 giao dịch, 6956 byte, từ c-0004 tới c-0004
+d) 2 thông điệp nhỏ, sau đó 1 thông điệp 30.000 byte:
+    1 lần: SUCCESS
+    2 lần: SUCCESS
+  +  442 ms  gửi 2 phong bì nhãn d tới 127.0.0.1:17110, mỗi phong bì 1048 byte, xong lúc +443 ms
+  +  486 ms  gửi 1 phong bì nhãn D tới 127.0.0.1:17110, mỗi phong bì 30952 byte, xong lúc +488 ms
+  +  490 ms  khối 8: 2 giao dịch, 2106 byte, từ d-0000 tới d-0001
+  +  490 ms  khối 9: 1 giao dịch, 30958 byte, từ D-0000 tới D-0000
+e) 2 thông điệp 6.000 byte, nghỉ 1,5 giây, thêm 2 thông điệp 6.000 byte:
+    2 lần: SUCCESS
+    2 lần: SUCCESS
+  +  442 ms  gửi 2 phong bì nhãn e tới 127.0.0.1:17110, mỗi phong bì 6949 byte, xong lúc +444 ms
+  + 1987 ms  gửi 2 phong bì nhãn E tới 127.0.0.1:17110, mỗi phong bì 6951 byte, xong lúc +1989 ms
+  + 1990 ms  khối 10: 2 giao dịch, 13910 byte, từ e-0000 tới e-0001
+  + 2445 ms  khối 11: 2 giao dịch, 13912 byte, từ E-0000 tới E-0001

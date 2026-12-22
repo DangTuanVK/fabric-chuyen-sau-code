@@ -1,0 +1,7 @@
+validateKVRead	validator.go:183
+validateReadSet	validator.go:172
+validateTx	validator.go:143
+validateEndorserTX	validator.go:132
+validateAndPrepareBatch	validator.go:100
+chayKhoi	sach_ch08_test.go:46
+TestSachKhoiBonGiaoDich	sach_ch08_test.go:96

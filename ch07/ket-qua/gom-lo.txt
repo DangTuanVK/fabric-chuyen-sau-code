@@ -1,0 +1,6 @@
+a) 3 giao dịch gửi tới cả bốn nút:
+  +  446 ms  gửi 3 phong bì nhãn b tới 4 nút, mỗi phong bì 1051 byte, xong lúc +451 ms
+  +  660 ms  khối 4: 3 giao dịch, 3167 byte, từ b-0000 tới b-0002
+b) 3 giao dịch chỉ gửi tới nút 3 (không phải lãnh đạo):
+  +  442 ms  gửi 3 phong bì nhãn c tới 1 nút, mỗi phong bì 1051 byte, xong lúc +445 ms
+  + 2629 ms  khối 5: 3 giao dịch, 3167 byte, từ c-0001 tới c-0002

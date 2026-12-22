@@ -1,0 +1,16 @@
+  gửi 25 phong bì tới 4 nút, mỗi phong bì 1050 byte (Payload + Signature)
+    127.0.0.1:17210: 25 lần SUCCESS
+    127.0.0.1:17220: 25 lần SUCCESS
+    127.0.0.1:17230: 25 lần SUCCESS
+    127.0.0.1:17240: 25 lần SUCCESS
+các khối, đọc từ nút 2:
+   khối 1: 10 giao dịch, 10553 byte, từ a-0000 tới a-0009
+   khối 2: 10 giao dịch, 10556 byte, từ a-0010 tới a-0019
+   khối 3: 5 giao dịch, 5277 byte, từ a-0020 tới a-0024
+  Deliver kết thúc với trạng thái SUCCESS
+khối 1, đầy đủ:
+  khối 1: 10 giao dịch, 10553 byte dữ liệu
+    mã băm đầu khối 0549dcefc17a..., mã băm khối trước caf38d52df6d..., mã băm dữ liệu 4f65426741b5...
+    3 chữ ký, của các nút có mã số: 1 (chữ ký 70 byte, nonce 24 byte); 4 (chữ ký 70 byte, nonce 24 byte); 2 (chữ ký 70 byte, nonce 24 byte)
+    siêu dữ liệu SIGNATURES dài 320 byte
+    last_config 0; SmartBFT: view_id 0, latest_sequence 1, decisions_in_view 0, black_list []

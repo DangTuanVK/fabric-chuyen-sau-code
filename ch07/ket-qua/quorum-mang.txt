@@ -1,0 +1,11 @@
+dừng nút 4 (còn 3 trong 4 nút, quorum là 3); gửi 5 giao dịch tới ba nút còn lại:
+  gửi 5 phong bì tới 3 nút, mỗi phong bì 1050 byte (Payload + Signature)
+  khối đã ghi trên nút 1: trước 6, sau 7
+    3 chữ ký, của các nút có mã số: 3 (chữ ký 70 byte, nonce 24 byte); 2 (chữ ký 70 byte, nonce 24 byte); 1 (chữ ký 71 byte, nonce 24 byte)
+dừng thêm nút 3 (còn 2 trong 4 nút); gửi 5 giao dịch tới hai nút còn lại:
+  gửi 5 phong bì tới 2 nút, mỗi phong bì 1051 byte (Payload + Signature)
+    127.0.0.1:17210: 5 lần SUCCESS
+    127.0.0.1:17220: 5 lần SUCCESS
+  khối đã ghi trên nút 1: trước 7, 6 giây sau 7
+chạy lại nút 3 và nút 4; 20 giây sau, khối đã ghi: nút 1 = 7, nút 3 = 7, nút 4 = 6
+  số giao dịch nhãn r trong sổ cái của nút 1: 0

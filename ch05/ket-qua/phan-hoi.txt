@@ -1,0 +1,27 @@
+Peer của Org1:
+ProcessProposal tại 127.0.0.1:17051 (6 ms)
+  lỗi gRPC        không
+  Response        status=200 message="" payload="a=90 b=210"
+  Payload         183 byte, SHA-256 bắt đầu bằng bb5b646b
+  Endorsement     người ký thuộc Org1MSP (818 byte), chữ ký 71 byte
+  Interest        {"chaincodes":[{"name":"sotaisan"}]}
+  ProposalResponsePayload: proposal_hash d49bfd65..., ChaincodeAction 146 byte
+    results 110 byte, events 0 byte, response.status 200, chaincode_id sotaisan:1.0
+    không gian tên "_lifecycle" (43 byte)
+      đọc  "namespaces/fields/sotaisan/Sequence" phiên bản (4, 0)
+    không gian tên "sotaisan" (37 byte)
+      đọc  "a"                                phiên bản (5, 0)
+      đọc  "b"                                phiên bản (6, 0)
+      ghi  "a"                                = "90"
+      ghi  "b"                                = "210"
+Peer của Org2:
+ProcessProposal tại 127.0.0.1:17061 (10 ms)
+  lỗi gRPC        không
+  Response        status=200 message="" payload="a=90 b=210"
+  Payload         183 byte, SHA-256 bắt đầu bằng bb5b646b
+  Endorsement     người ký thuộc Org2MSP (822 byte), chữ ký 70 byte
+  Interest        {"chaincodes":[{"name":"sotaisan"}]}
+Ghép giao dịch từ hai phản hồi:
+  CreateSignedTx: thành công
+  giao dịch: Envelope.payload 3850 byte, chữ ký của người gửi 71 byte, 1 hành động, 2 chứng thực: Org1MSP, Org2MSP
+  ProposalResponsePayload trong giao dịch: 183 byte, SHA-256 bắt đầu bằng bb5b646b

@@ -1,0 +1,14 @@
+$ tar tzf sotaisan_org1.tar.gz
+metadata.json
+code.tar.gz
+$ cat metadata.json
+{"type":"ccaas","label":"sotaisan_org1"}
+$ tar xzOf code.tar.gz connection.json
+{"address":"127.0.0.1:19001","dial_timeout":"10s","tls_required":false}
+$ peer lifecycle chaincode calculatepackageid sotaisan_org1.tar.gz
+sotaisan_org1:329e89b08aefdffd8ca0d064b64e6fd5a35c1ced0c8de5193477a45374714767
+$ sha256sum sotaisan_org1.tar.gz
+329e89b08aefdffd8ca0d064b64e6fd5a35c1ced0c8de5193477a45374714767
+$ peer lifecycle chaincode calculatepackageid sotaisan_org2.tar.gz
+sotaisan_org2:d088e0b2ed0f9e3cfb8d2522fe0bda59a97445701a35f4e79c8ef71d10fee70a
+kích thước: 441 byte

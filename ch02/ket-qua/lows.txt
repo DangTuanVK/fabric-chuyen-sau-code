@@ -1,0 +1,4 @@
+ecdsa.Sign của Go:     2000 chữ ký, S cao: 1009 (50.5%); độ dài DER: 69 byte: 4, 70 byte: 492, 71 byte: 1018, 72 byte: 486
+BCCSP sw của Fabric:   2000 chữ ký, S cao: 0 (0.0%); độ dài DER: 69 byte: 8, 70 byte: 1000, 71 byte: 992
+Verify dạng low-S: hợp lệ=true, lỗi=<nil>
+Verify dạng S cao (r, n-s): hợp lệ=false, lỗi=Failed verifing with opts [<nil>]: Invalid S. Must be smaller than half the order

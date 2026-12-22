@@ -1,0 +1,15 @@
+set a 1:
+Chaincode invoke successful. result: status:200
+get a: 1
+ghidoc a 2: trước khi ghi: "1"; sau khi ghi "2": "1"
+thongtin: txid=...c946c8d0 kênh=kenh4 người gọi thuộc "Org1MSP", giờ giao 
+dịch có=true
+setghep asset blue a1 5 -> khóa (hex): payload:"00 61 73 73 65 74 00 62 6c 75 65 00 61 31 00"
+setghep asset blue a2 7 -> khóa (hex): payload:"00 61 73 73 65 74 00 62 6c 75 65 00 61 32 00"
+setghep asset red a3 9 -> khóa (hex): payload:"00 61 73 73 65 74 00 72 65 64 00 61 33 00"
+tiento asset blue: blue/a1=5 blue/a2=7
+tiento asset blu:  
+tiento asset:      blue/a1=5 blue/a2=7 red/a3=9
+khoang "" "":      1 khóa: a
+sau dien 250, khoang "" "":  251 khóa, từ a tới k0249
+thông điệp peer Org1 nhận cho truy vấn này: GET_STATE_BY_RANGE 1, QUERY_STATE_NEXT 2

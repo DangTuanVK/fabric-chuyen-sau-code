@@ -1,0 +1,14 @@
+Ngăn xếp 1:
+  orderer/consensus/smartbft.(*Assembler).AssembleProposal       orderer/consensus/smartbft/assembler.go:45
+  SB/internal/bft.(*Controller).propose                          SB/internal/bft/controller.go:494
+  SB/internal/bft.(*Controller).run                              SB/internal/bft/controller.go:518
+  SB/internal/bft.(*Controller).Start.func1                      SB/internal/bft/controller.go:821
+  created by SB/internal/bft.(*Controller).Start in goroutine 275 SB/internal/bft/controller.go:819
+Ngăn xếp 2:
+  orderer/consensus/smartbft.(*BFTChain).Deliver                 orderer/consensus/smartbft/chain.go:371
+  SB/pkg/consensus.(*Consensus).Deliver                          SB/pkg/consensus/consensus.go:77
+  SB/internal/bft.(*MutuallyExclusiveDeliver).Deliver            SB/internal/bft/controller.go:970
+  SB/internal/bft.(*Controller).decide                           SB/internal/bft/controller.go:539
+  SB/internal/bft.(*Controller).run                              SB/internal/bft/controller.go:509
+  SB/internal/bft.(*Controller).Start.func1                      SB/internal/bft/controller.go:821
+  created by SB/internal/bft.(*Controller).Start in goroutine 275 SB/internal/bft/controller.go:819

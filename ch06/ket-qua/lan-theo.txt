@@ -1,0 +1,10 @@
+Ngăn xếp 1:
+  orderer/common/blockcutter.(*receiver).Ordered                     orderer/common/blockcutter/blockcutter.go:74
+  orderer/consensus/etcdraft.(*Chain).ordered                        orderer/consensus/etcdraft/chain.go:1024
+  orderer/consensus/etcdraft.(*Chain).run                            orderer/consensus/etcdraft/chain.go:725
+  created by orderer/consensus/etcdraft.(*Chain).Start               orderer/consensus/etcdraft/chain.go:381
+Ngăn xếp 2:
+  orderer/consensus/etcdraft.(*Chain).writeBlock                     orderer/consensus/etcdraft/chain.go:888
+  orderer/consensus/etcdraft.(*Chain).apply                          orderer/consensus/etcdraft/chain.go:1193
+  orderer/consensus/etcdraft.(*Chain).run                            orderer/consensus/etcdraft/chain.go:812
+  created by orderer/consensus/etcdraft.(*Chain).Start               orderer/consensus/etcdraft/chain.go:381

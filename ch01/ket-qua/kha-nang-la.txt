@@ -1,0 +1,6 @@
+$ osnadmin channel join --channelID kenhla --config-block genesis.block
+Status: 400
+{
+	"error": "cannot join: failed creating ledger resources: error checking bundle for channel: kenhla: config requires unsupported channel capabilities: Channel capability V9_9 is required but not supported: Channel capability V9_9 is required but not supported"
+}
+

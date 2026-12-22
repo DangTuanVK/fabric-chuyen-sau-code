@@ -1,0 +1,18 @@
+== chứng thư của client
+  subject=C=US, ST=California, L=San Francisco, OU=client, CN=han@org1.example.com
+  notBefore=Dec 21 14:02:47 2026 GMT
+  notAfter=Dec 21 14:03:47 2026 GMT
+== còn hạn (còn 60 giây): gửi đề nghị tới peer
+  lỗi gRPC        không
+  Response        status=200 message="" payload="\b\x01\x12 \x91\x15\x02E\xa59X\xbaͫe\x95\xe4\xaf\xd6\xcf\xc0\x8a\xf9\xa3\xa8^\xff\x9e2\xddw2 \xfa\xb6\xb2"
+  Payload         94 byte, SHA-256 bắt đầu bằng 243ba59d
+  Endorsement     người ký thuộc Org1MSP (822 byte), chữ ký 71 byte
+== còn hạn: gửi phong bì tới nút sắp thứ tự
+Broadcast: SUCCESS 
+== hết hạn được 3 giây: gửi lại đúng đề nghị đã ký
+  lỗi gRPC        Unknown: proposal client identity expired
+  phản hồi        không có
+== hết hạn: gửi lại đúng phong bì đã ký
+Broadcast: BAD_REQUEST broadcast client identity expired
+== hết hạn: ký một đề nghị mới ở phía client
+lỗi khi nạp MSP: signing identity expired 3.818843883s ago

@@ -1,0 +1,8 @@
+add A    [>A/0  -  -]
+add B    [>A/0  B/0  -]
+add C    [>A/0  B/0  C/0]
+get A    [>A/1  B/0  C/0]
+add D    [A/0  D/0  >C/0]
+get C    [A/0  D/0  >C/1]
+add E    [E/0  >D/0  C/0]
+còn B: false, còn A: false

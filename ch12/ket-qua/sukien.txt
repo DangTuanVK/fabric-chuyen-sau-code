@@ -1,0 +1,15 @@
+chiều cao trước thực nghiệm: 5; sau: 10
+$ sachud sukien -tu 5 -giay 3
+  khối 5  tx 3ccceb1c...  TaoLo  "lo1 thuộc nông trại A"
+  khối 6  tx bda7dfea...  ChuyenLo  "lo1: nông trại A -> nhà rang B"
+  khối 7  tx 6193a5f2...  ChuyenLo  "lo1: nhà rang B -> cửa hàng C"
+  khối 8  tx 1e66ec0a...  ChuyenLo  "lo1: cửa hàng C -> chủ 2"
+  khối 9  tx c943f80f...  TaoLo  "lo-moi-5 thuộc nông trại A"
+  khối 9  tx ef419b88...  TaoLo  "lo-moi-3 thuộc nông trại A"
+  khối 9  tx 3273d3f6...  TaoLo  "lo-moi-7 thuộc nông trại A"
+  khối 9  tx 11cd7e9e...  TaoLo  "lo-moi-6 thuộc nông trại A"
+  khối 9  tx 504798fd...  TaoLo  "lo-moi-4 thuộc nông trại A"
+  khối 9  tx cec253ba...  TaoLo  "lo-moi-2 thuộc nông trại A"
+  khối 9  tx a9040679...  TaoLo  "lo-moi-0 thuộc nông trại A"
+  khối 9  tx 863b543f...  TaoLo  "lo-moi-1 thuộc nông trại A"
+  tổng 12 sự kiện

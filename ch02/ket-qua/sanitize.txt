@@ -1,0 +1,5 @@
+chứng thư đầu vào: 345 byte DER, chữ ký CA có S cao=true
+IsWellFormed(đầu vào): <nil>
+chứng thư sau Serialize(): 344 byte DER, chữ ký CA có S cao=false, trùng byte với đầu vào=false
+Id của định danh = SHA-256(chứng thư đã đổi về low-S): true; = SHA-256(chứng thư đầu vào): false
+Validate: hợp lệ

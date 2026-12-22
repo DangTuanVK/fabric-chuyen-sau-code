@@ -1,0 +1,43 @@
+chữ ký hỏng:
+  lỗi gRPC        Unknown: error validating proposal: access denied: channel [kenh5] creator org [Org1MSP]
+  phản hồi        không có
+mã giao dịch không khớp:
+  lỗi gRPC        Unknown: error validating proposal: incorrectly computed txid 'abababab...abababab' -- expected 
+'d1d993a8...48e22c66'
+  phản hồi        không có
+dấu thời gian lùi 20 phút:
+  lỗi gRPC        Unknown: request unauthorized due to incorrect timestamp 2026-12-19T00:24:44Z, peer time 
+2026-12-19T00:44:44Z, peer.authentication.timewindow 15m0s
+  phản hồi        không có
+người gửi là một peer (không thỏa Writers):
+  lỗi gRPC        Unknown: Failed evaluating policy on signed data during check policy on channel [kenh5] with policy 
+[/Channel/Application/Writers]: [implicit policy evaluation failed - 0 sub-policies were satisfied, but this policy 
+requires 1 of the 'Writers' sub-policies to be satisfied]
+  phản hồi        không có
+cùng một đề nghị, lần 1:
+  lỗi gRPC        không
+  Response        status=200 message="" payload=""
+cùng một đề nghị, lần 2:
+  lỗi gRPC        không
+  Response        status=200 message="" payload=""
+gửi giao dịch của đề nghị đó:
+  Submit và CommitStatus: khối 8, mã kiểm tra VALID
+cùng một đề nghị, lần 3, sau khi giao dịch đã vào khối:
+  lỗi gRPC        Unknown: duplicate transaction found [c3c14ede...b8a5a14b]. Creator [...]
+  phản hồi        không có
+đề nghị có dấu thời gian lùi 20 phút, qua Gateway của Org1, peer chứng thực là peer của chính Gateway:
+  Endorse: lỗi gRPC Aborted: failed to endorse transaction, see attached details for more info
+    chi tiết: peer 127.0.0.1:17051 (Org1MSP): request unauthorized due to incorrect timestamp 2026-12-19T00:24:46Z, 
+peer time 2026-12-19T00:44:46Z, peer.authentication.timewindow 15m0s
+cùng đề nghị đó, yêu cầu nêu tổ chức chứng thực là Org2 (peer ở xa):
+  Endorse: lỗi gRPC Aborted: failed to collect enough transaction endorsements, see attached details for more info
+    chi tiết: peer 127.0.0.1:17061 (Org2MSP): rpc error: code = Unknown desc = request unauthorized due to incorrect 
+timestamp 2026-12-19T00:24:46Z, peer time 2026-12-19T00:44:46Z, peer.authentication.timewindow 15m0s
+ngay sau đó, một đề nghị hợp lệ với tổ chức chứng thực là Org2:
+  thời gian Endorse: 9 ms
+  Endorse: thành công
+  giao dịch: Envelope.payload 2908 byte, chữ ký của người gửi 0 byte, 1 hành động, 1 chứng thực: Org2MSP
+8 giây sau, lặp lại:
+  thời gian Endorse: 6 ms
+  Endorse: thành công
+  giao dịch: Envelope.payload 2909 byte, chữ ký của người gửi 0 byte, 1 hành động, 1 chứng thực: Org2MSP

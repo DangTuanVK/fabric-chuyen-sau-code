@@ -1,0 +1,6 @@
+Evaluate set e 1:
+  Evaluate: status=200 payload=""
+Evaluate get e:
+  Evaluate: status=200 payload=""
+Evaluate get a:
+  Evaluate: status=200 payload="100"

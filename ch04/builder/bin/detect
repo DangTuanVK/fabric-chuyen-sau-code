@@ -1,0 +1,5 @@
+#!/bin/bash
+# Builder ngoài của sách cho chaincode dạng dịch vụ, viết theo mẫu trong docs/source/cc_service.md.
+# detect <thư mục mã> <thư mục metadata>: nhận gói có "type": "ccaas" trong metadata.json.
+set -euo pipefail
+[ "$(jq -r .type "$2/metadata.json" | tr '[:upper:]' '[:lower:]')" = "ccaas" ]

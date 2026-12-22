@@ -1,0 +1,6 @@
+KETQUA ChannelList trước UpdateChannel: trả về=true
+KETQUA UpdateChannel(kênh không tồn tại) lỗi: channel does not exist
+KETQUA ChannelList sau UpdateChannel lỗi: trả về trong 3 giây=false
+--- PASS: TestSachUpdateChannelKhongMoKhoa
+PASS
+ok  	github.com/hyperledger/fabric/orderer/common/multichannel

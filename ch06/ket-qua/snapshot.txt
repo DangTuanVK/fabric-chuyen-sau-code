@@ -1,0 +1,36 @@
+dừng nút 2 ở khối 15; gửi 120 thông điệp 6.000 byte tới nút 1
+    120 lần: SUCCESS
+nhật ký của nút 1:
+  09:26:37.945 apply: Accumulated 206904 bytes since last snapshot, exceeding size limit (204800 bytes), taking 
+  snapshot at block [19] (index: 30), last snapshotted block number is 0
+  09:26:37.959 apply: Accumulated 210063 bytes since last snapshot, exceeding size limit (204800 bytes), taking 
+  snapshot at block [34] (index: 45), last snapshotted block number is 19
+  09:26:37.975 apply: Accumulated 210060 bytes since last snapshot, exceeding size limit (204800 bytes), taking 
+  snapshot at block [49] (index: 60), last snapshotted block number is 34
+  09:26:37.990 apply: Accumulated 210057 bytes since last snapshot, exceeding size limit (204800 bytes), taking 
+  snapshot at block [64] (index: 75), last snapshotted block number is 49
+nút 1: khối mới nhất 75; thư mục snapshot và WAL:
+ snap/kenh6:
+       14031  0000000000000009-000000000000001e.snap
+       14032  0000000000000009-000000000000002d.snap
+       14033  0000000000000009-000000000000003c.snap
+       14031  0000000000000009-000000000000004b.snap
+ wal/kenh6:
+    64000000  0000000000000000-0000000000000000.wal
+    64000000  0.tmp
+nhật ký của nút 2 sau khi chạy lại:
+  09:26:41.114 start: Restarting raft node channel=kenh6 node=2
+  09:26:43.158 restore: log [committed=26, applied=26, applying=26, unstable.offset=27, unstable.offsetInProgress=27, 
+  len(unstable.Entries)=0] starts to restore snapshot [index: 75, term: 9] channel=kenh6 node=2
+  09:26:43.158 restore: 2 [commit: 75, lastindex: 75, lastterm: 9] restored snapshot [index: 75, term: 9] channel=kenh6 
+  node=2
+  09:26:43.158 handleSnapshot: 2 [commit: 75] restored snapshot [index: 75, term: 9] channel=kenh6 node=2
+  09:26:43.158 saveSnap: Persisting snapshot (term: 9, index: 75) to WAL and disk channel=kenh6 node=2
+  09:26:43.160 catchUp: Catching up with snapshot taken at block [64], starting from block [16] channel=kenh6 node=2
+  09:26:43.164 fetchLastBlockSeq: [channel: kenh6] 127.0.0.1:17110 is at block sequence of 75 channel=kenh6
+  09:26:43.164 fetchLastBlockSeq: Skipping pulling from 127.0.0.1:17120: minimum requested sequence is 16 but 
+  127.0.0.1:17120 is at sequence 15 channel=kenh6
+  09:26:43.164 fetchLastBlockSeq: [channel: kenh6] 127.0.0.1:17130 is at block sequence of 75 channel=kenh6
+  09:26:43.165 func1: Received error of type 'minimum requested sequence is 16 but 127.0.0.1:17120 is at sequence 15' 
+  from 127.0.0.1:17120 channel=kenh6
+khối mới nhất: nút 1 = 75, nút 2 = 75

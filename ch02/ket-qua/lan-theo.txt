@@ -1,0 +1,7 @@
+msp.(*bccspmsp).validateCertAgainstChain()                     msp/mspimplvalidate.go:101
+msp.(*bccspmsp).validateIdentityAgainstChain(...)              msp/mspimplvalidate.go:98
+msp.(*bccspmsp).validateIdentity()                             msp/mspimplvalidate.go:46
+msp.(*bccspmsp).Validate()                                     msp/mspimpl.go:330
+msp/cache.(*cachedMSP).Validate()                              msp/cache/cache.go:100
+msp/cache.(*cachedIdentity).Validate()                         msp/cache/cache.go:62
+msp/cache.TestSachCh02LanTheo()                                msp/cache/sach_cache_ch02_test.go:90

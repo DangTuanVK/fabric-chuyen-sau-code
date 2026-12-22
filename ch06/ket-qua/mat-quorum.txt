@@ -1,0 +1,16 @@
+lãnh đạo ở nhiệm kỳ 8; dừng hai nút, chỉ còn nút 1 chạy; chờ 25 giây
+Broadcast tới nút 1:
+    1 lần: SERVICE_UNAVAILABLE (no Raft leader)
+Deliver khối 1 từ nút 1, error_response mặc định (STRICT):
+  Deliver kết thúc với trạng thái SERVICE_UNAVAILABLE
+Deliver khối 1 từ nút 1, error_response = BEST_EFFORT:
+   khối 1: 10 giao dịch, 10536 byte, từ a-0000 tới a-0009
+  Deliver kết thúc với trạng thái SUCCESS
+nhật ký của nút 1 trong 25 giây đó:
+  09:26:09.156 hup: 1 is starting a new election at term 8 channel=kenh6 node=1
+  09:26:09.157 becomePreCandidate: 1 became pre-candidate at term 8 channel=kenh6 node=1
+  09:26:16.157 hup: 1 is starting a new election at term 8 channel=kenh6 node=1
+  09:26:16.157 becomePreCandidate: 1 became pre-candidate at term 8 channel=kenh6 node=1
+  09:26:23.156 hup: 1 is starting a new election at term 8 channel=kenh6 node=1
+  09:26:23.156 becomePreCandidate: 1 became pre-candidate at term 8 channel=kenh6 node=1
+sau khi chạy lại hai nút: lãnh đạo là nút 1, nhiệm kỳ 9

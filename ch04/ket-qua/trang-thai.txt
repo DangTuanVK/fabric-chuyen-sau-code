@@ -1,0 +1,12 @@
+trangthai 200:
+  Chaincode invoke successful. result: status:200  message:"mã 200"  payload:"payload 200"
+trangthai 300:
+  Chaincode invoke successful. result: status:300  message:"mã 300"  payload:"payload 300"
+trangthai 399:
+  Chaincode invoke successful. result: status:399  message:"mã 399"  payload:"payload 399"
+trangthai 400:
+  Error: endorsement failure during invoke. response: status:400  message:"mã 400"  payload:"payload 400"
+trangthai 499:
+  Error: endorsement failure during invoke. response: status:499  message:"mã 499"  payload:"payload 499"
+trangthai 500:
+  Error: endorsement failure during invoke. response: status:500  message:"mã 500"  payload:"payload 500"

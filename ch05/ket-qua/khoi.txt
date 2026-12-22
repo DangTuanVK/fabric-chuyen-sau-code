@@ -1,0 +1,16 @@
+khối 26, 4953 byte
+loại: 3  kênh: kenh5  giờ của người gửi: 2026-12-19T00:45:35.436836461Z
+tx_id trong khối:            78fb687b...ec096299
+SHA-256(nonce || creator):   78fb687b...ec096299
+nonce 24 byte, creator 822 byte (chứng thư PEM 810 byte), người gửi thuộc Org1MSP
+số hành động trong giao dịch: 1
+đối số trong giao dịch: ['chuyen', 'a', 'b', '10']
+chứng thực: Org1MSP (chữ ký 70 byte), Org2MSP (chữ ký 71 byte)
+chaincode: sotaisan 1.0  response.status: 200  payload: a=90 b=210
+không gian tên _lifecycle:
+   đọc  namespaces/fields/sotaisan/Sequence phiên bản (4, 0)
+không gian tên sotaisan:
+   đọc  a phiên bản (5, 0)
+   đọc  b phiên bản (7, 0)
+   ghi  a = 90
+   ghi  b = 210

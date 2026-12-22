@@ -1,0 +1,37 @@
+$ discover endorsers --chaincode sotaisan
+Chaincode: sotaisan
+  nhóm G0: Org1MSP 127.0.0.1:17051 (chiều cao 9)
+  nhóm G1: Org2MSP 127.0.0.1:17061 (chiều cao 9)
+  nhóm G2: Org3MSP 127.0.0.1:17071 (chiều cao 9)
+  bố cục 1: G0: 1, G1: 1
+  bố cục 2: G0: 1, G2: 1
+1. Ba tiến trình chaincode đang chạy, sáu giao dịch liên tiếp:
+  chứng thực: Org1MSP, Org2MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org2MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org2MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org2MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+2. Chaincode của Org2 dừng, bốn giao dịch liên tiếp:
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+  chứng thực: Org1MSP, Org3MSP; mã kiểm tra VALID
+3. Chaincode của Org2 và Org3 dừng:
+  thời gian Endorse: 10 ms
+  Endorse: lỗi gRPC Aborted: failed to collect enough transaction endorsements, see attached details for more info
+    chi tiết: peer 127.0.0.1:17061 (Org2MSP): error in simulation: failed to execute transaction c0159a11...8cb21c1f: 
+could not launch chaincode sotaisan_org2:803947a3...d6b3c6de: ...
+    chi tiết: peer 127.0.0.1:17071 (Org3MSP): error in simulation: failed to execute transaction c0159a11...8cb21c1f: 
+could not launch chaincode sotaisan_org3:f95f5794...ca9a98ee: ...
+4. Yêu cầu nêu rõ tổ chức chứng thực là Org1 (không đủ theo chính sách):
+  thời gian Endorse: 6 ms
+  Endorse: thành công
+  giao dịch: Envelope.payload 2902 byte, chữ ký của người gửi 0 byte, 1 hành động, 1 chứng thực: Org1MSP
+  ProposalResponsePayload trong giao dịch: 141 byte, SHA-256 bắt đầu bằng f99b2a93
+  Submit và CommitStatus: khối 20, mã kiểm tra ENDORSEMENT_POLICY_FAILURE
+5. Yêu cầu nêu tổ chức chứng thực là Org1 và Org2 (chaincode của Org2 dừng):
+  thời gian Endorse: 7 ms
+  Endorse: lỗi gRPC Aborted: failed to collect enough transaction endorsements, see attached details for more info
+    chi tiết: peer 127.0.0.1:17061 (Org2MSP): error in simulation: failed to execute transaction 17345c2d...a4467afe: 
+could not launch chaincode sotaisan_org2:803947a3...d6b3c6de: ...

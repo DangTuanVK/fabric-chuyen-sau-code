@@ -1,0 +1,28 @@
+== blockhash (exit 0)
+KETQUA DataHash_0 9bf0fbe5668e90549a78afe9419c24d31c6d94d8745115d08492f95ccb0a2cc6
+KETQUA header_0 3027020100040004209bf0fbe5668e90549a78afe9419c24d31c6d94d8745115d08492f95ccb0a2cc6
+KETQUA H_0 804bd5765db912f2946534b3ebc84d3e010e518696bdc30211e04e82fa30c402
+KETQUA DataHash_1 27ca64c092a959c7edc525ed45e845b1de6a7590d173fd2fad9133c8a779a1e3
+KETQUA H_1 70cc54dd031b00b4c876ba449f0a0b8078f3854dc57de331a61806ad70a9bdd1
+KETQUA noi_abc ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+--- PASS: TestSachBamKhoi
+PASS
+ok  	github.com/hyperledger/fabric/protoutil
+== blockstream (exit 0)
+KETQUA tep 27 byte (khoi0 tron tai offset 0, khoi1 cat con nua)
+KETQUA khoi0 doc duoc 18 byte, dau = 00000002
+KETQUA khoi1 err = unexpected end of blockfile
+--- PASS: TestSachKhoiGhiDo
+PASS
+ok  	github.com/hyperledger/fabric/common/ledger/blkstorage
+== historykey (exit 0)
+KETQUA historykey 62617369630001066173736574310001070102
+--- PASS: TestSachKhoaLichSu
+PASS
+ok  	github.com/hyperledger/fabric/core/ledger/kvledger/history
+== statekey (exit 0)
+KETQUA statekey 64626173696300617373657431
+KETQUA statekey_decode basic asset1
+--- PASS: TestSachKhoaTrangThai
+PASS
+ok  	github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/statedb/stateleveldb

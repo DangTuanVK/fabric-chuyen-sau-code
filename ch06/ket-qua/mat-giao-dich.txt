@@ -1,0 +1,7 @@
+gửi 4 thông điệp nhãn mat tới lãnh đạo (nút 2), dừng nút đó sau 0,5 giây:
+    4 lần: SUCCESS
+lãnh đạo mới: nút 3
+các khối sau khối 14, đọc từ nút 2 sau khi chạy lại:
+   khối 15: 10 giao dịch, 10534 byte, từ sau-0000 tới sau-0009
+  Deliver kết thúc với trạng thái SUCCESS
+số thông điệp nhãn mat trong sổ cái: 0

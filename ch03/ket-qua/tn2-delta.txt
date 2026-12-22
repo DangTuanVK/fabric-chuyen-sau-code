@@ -1,0 +1,18 @@
+Loại     Phần tử                                        Tập đọc  Tập ghi  Trong tập thay đổi
+Group    /Channel                                       0        0        không
+Group    /Channel/Application                           0        1        có
+Policy   /Channel/Application/Admins                    0        0        không
+Value    /Channel/Application/Capabilities              0        0        không
+Policy   /Channel/Application/Endorsement               0        0        không
+Policy   /Channel/Application/LifecycleEndorsement      0        0        không
+Group    /Channel/Application/Org1MSP                   0        0        không
+Group    /Channel/Application/Org2MSP                   0        0        không
+Group    /Channel/Application/Org3MSP                   0        0        không
+Group    /Channel/Application/Org4MSP                   -        0        có
+Policy   /Channel/Application/Readers                   0        0        không
+Policy   /Channel/Application/Writers                   0        0        không
+Policy   /Channel/Application/Org4MSP/Admins            -        0        có
+Policy   /Channel/Application/Org4MSP/Endorsement       -        0        có
+Value    /Channel/Application/Org4MSP/MSP               -        0        có
+Policy   /Channel/Application/Org4MSP/Readers           -        0        có
+Policy   /Channel/Application/Org4MSP/Writers           -        0        có

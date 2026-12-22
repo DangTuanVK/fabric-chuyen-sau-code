@@ -1,0 +1,7 @@
+ngu 8 (thời hạn thực thi 5s):
+  Error: endorsement failure during invoke. response: status:500  message:"error in simulation: failed to execute 
+  transaction ...cdc7a815: error sending: timeout expired while executing transaction"
+  lệnh trả về sau 5 giây
+nhật ký của tiến trình chaincode sau đó:
+  ngu 8s xong, PutState sau khi ngủ: PUT_STATE failed: transaction ID: 
+7016e9e14e290bf0bc7bde999135c42d121ec9e960533dbbefafd1b2cdc7a815: no ledger context

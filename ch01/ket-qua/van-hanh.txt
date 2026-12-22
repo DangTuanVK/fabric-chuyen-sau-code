@@ -1,0 +1,5 @@
+peer /healthz:    {"status":"OK"}
+peer /version:    {"CommitSHA":"86c1172be","Version":"v3.1.5"}
+orderer /healthz: {"status":"OK"}
+orderer /version: {"CommitSHA":"86c1172be","Version":"v3.1.5"}
+orderer /participation/v1/channels: {"systemChannel":null,"channels":[{"name":"mangthu","url":"/participation/v1/channels/mangthu"}]}

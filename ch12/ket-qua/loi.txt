@@ -1,0 +1,9 @@
+$ sachud gui TaoLo lo1 cà phê nông trại A
+  txid f1fc4b64...  Endorse 5 ms
+  LỖI Endorse Aborted: failed to endorse transaction, see attached details for more info [Org1MSP 127.0.0.1:17051: chaincode response 500, lô lo1 đã tồn tại]
+$ sachud hoi KhongCo lo1
+  Evaluate 5 ms: LỖI Unknown: evaluate call to endorser returned error: chaincode response 500, hợp đồng LoHang không có hàm KhongCo [Org1MSP 127.0.0.1:17051: chaincode response 500, hợp đồng LoHang không có hàm KhongCo]
+$ sachud hoi XemLo
+  Evaluate 6 ms: LỖI Unknown: evaluate call to endorser returned error: chaincode response 500, thiếu đối số: cần 1, nhận 0 [Org1MSP 127.0.0.1:17051: chaincode response 500, thiếu đối số: cần 1, nhận 0]
+$ sachud hoi Khac:XemLo lo1
+  Evaluate 5 ms: LỖI Unknown: evaluate call to endorser returned error: chaincode response 500, không có hợp đồng Khac [Org1MSP 127.0.0.1:17051: chaincode response 500, không có hợp đồng Khac]

@@ -1,0 +1,25 @@
+Nút sắp thứ tự, đường thứ 1:
+  common/configtx.(*ValidatorImpl).authorizeUpdate                       common/configtx/update.go:116
+  common/configtx.(*ValidatorImpl).proposeConfigUpdate                   common/configtx/validator.go:142
+  common/configtx.(*ValidatorImpl).ProposeConfigUpdate                   common/configtx/validator.go:133
+  orderer/common/multichannel.(*ChainSupport).ProposeConfigUpdate        orderer/common/multichannel/chainsupport.go:134
+  orderer/common/msgprocessor.(*StandardChannel).ProcessConfigUpdateMsg  orderer/common/msgprocessor/standardchannel.go:131
+  orderer/common/broadcast.(*Handler).ProcessMessage                     orderer/common/broadcast/broadcast.go:183
+  orderer/common/broadcast.(*Handler).Handle                             orderer/common/broadcast/broadcast.go:80
+  orderer/common/server.(*server).Broadcast                              orderer/common/server/server.go:176
+  orderer/common/server.(*ThrottlingAtomicBroadcast).Broadcast           orderer/common/server/util.go:114
+Nút sắp thứ tự, đường thứ 2:
+  common/configtx.(*ValidatorImpl).authorizeUpdate                       common/configtx/update.go:116
+  common/configtx.(*ValidatorImpl).Validate                              common/configtx/validator.go:180
+  orderer/common/multichannel.(*ChainSupport).Validate                   orderer/common/multichannel/chainsupport.go:128
+  orderer/common/multichannel.(*BlockWriter).WriteConfigBlock            orderer/common/multichannel/blockwriter.go:120
+  orderer/consensus/etcdraft.(*Chain).writeConfigBlock                   orderer/consensus/etcdraft/chain.go:1372
+  orderer/consensus/etcdraft.(*Chain).writeBlock                         orderer/consensus/etcdraft/chain.go:904
+  orderer/consensus/etcdraft.(*Chain).apply                              orderer/consensus/etcdraft/chain.go:1193
+  orderer/consensus/etcdraft.(*Chain).run                                orderer/consensus/etcdraft/chain.go:812
+Peer, đường thứ 1:
+  common/configtx.(*ValidatorImpl).authorizeUpdate                       common/configtx/update.go:116
+  common/configtx.(*ValidatorImpl).Validate                              common/configtx/validator.go:180
+  core/peer.(*Channel).Apply                                             core/peer/channel.go:48
+  core/committer/txvalidator/v20.(*TxValidator).validateTx               core/committer/txvalidator/v20/validator.go:410
+  core/committer/txvalidator/v20.(*TxValidator).Validate.func1.1         core/committer/txvalidator/v20/validator.go:201

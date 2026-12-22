@@ -1,0 +1,7 @@
+KETQUA P1 = AND(OR(A,B),A), chữ ký [a,b]        -> thoa=false
+KETQUA P1 = AND(OR(A,B),A), chữ ký [b,a]        -> thoa=false
+KETQUA P2 = AND(A,OR(A,B)), chữ ký [a,b]        -> thoa=true
+KETQUA P2 = AND(A,OR(A,B)), chữ ký [b,a]        -> thoa=true
+--- PASS: TestSachThuTuNhanh
+PASS
+ok  	github.com/hyperledger/fabric/common/cauthdsl

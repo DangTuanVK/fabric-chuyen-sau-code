@@ -1,0 +1,12 @@
+khoangghi k0000 k0040 (40 khóa):
+    results 628 byte, events 0 byte, response.status 200, chaincode_id sotaisan:1.0
+      khoảng ["k0000", "k0040") duyệt hết=true: 40 bản ghi nguyên dạng
+khoangghi k0000 k0050 (50 khóa):
+    results 758 byte, events 0 byte, response.status 200, chaincode_id sotaisan:1.0
+      khoảng ["k0000", "k0050") duyệt hết=true: 50 bản ghi nguyên dạng
+khoangghi k0000 k0051 (51 khóa):
+    results 142 byte, events 0 byte, response.status 200, chaincode_id sotaisan:1.0
+      khoảng ["k0000", "k0051") duyệt hết=true: tóm tắt Merkle, max_degree=50, max_level=1, 1 mã băm
+khoangghi k0000 k0060 (60 khóa):
+    results 176 byte, events 0 byte, response.status 200, chaincode_id sotaisan:1.0
+      khoảng ["k0000", "k0060") duyệt hết=true: tóm tắt Merkle, max_degree=50, max_level=1, 2 mã băm

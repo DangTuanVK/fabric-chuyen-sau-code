@@ -1,0 +1,6 @@
+consensus_etcdraft_active_nodes{channel="kenh6"} 3
+consensus_etcdraft_cluster_size{channel="kenh6"} 3
+consensus_etcdraft_committed_block_number{channel="kenh6"} 13
+consensus_etcdraft_is_leader{channel="kenh6"} 1
+consensus_etcdraft_leader_changes{channel="kenh6"} 1
+consensus_etcdraft_snapshot_block_number{channel="kenh6"} 0

@@ -1,0 +1,2 @@
+cấu hình chưa có CRL: X hợp lệ; Y hợp lệ
+cấu hình có CRL ghi số sê-ri của X (thời điểm thu hồi ghi trong CRL: 30 ngày sau): X lỗi: could not validate identity against certification chain: The certificate has been revoked; Y hợp lệ

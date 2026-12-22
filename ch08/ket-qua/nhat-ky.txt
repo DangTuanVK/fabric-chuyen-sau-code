@@ -1,0 +1,2 @@
+Block [7] Transaction index [1] TxId [T1] marked as invalid by state validator. Reason code [MVCC_READ_CONFLICT]
+Block [7] Transaction index [3] TxId [T3] marked as invalid by state validator. Reason code [MVCC_READ_CONFLICT]

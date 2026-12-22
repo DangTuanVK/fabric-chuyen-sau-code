@@ -1,0 +1,5 @@
+#!/bin/bash
+# release <thư mục build> <thư mục phát hành>: peer đọc địa chỉ chaincode ở chaincode/server/connection.json.
+set -euo pipefail
+mkdir -p "$2/chaincode/server"
+cp "$1/connection.json" "$2/chaincode/server/connection.json"

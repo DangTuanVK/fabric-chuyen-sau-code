@@ -1,0 +1,5 @@
+$ Endorse qua Gateway của Org1, hàm giomay:
+  thời gian Endorse: 13 ms
+  Endorse: lỗi gRPC Aborted: failed to collect enough transaction endorsements, see attached details for more info
+    chi tiết: peer 127.0.0.1:17061 (Org2MSP): ProposalResponsePayloads do not match
+    chi tiết: peer 127.0.0.1:17071 (Org3MSP): ProposalResponsePayloads do not match

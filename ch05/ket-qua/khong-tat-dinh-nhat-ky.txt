@@ -1,0 +1,12 @@
+WARN ProposalResponsePayloads do not match. See [gateway.responsechecker] log warnings for details.
+WARN Compared to the initial endorser's response, the following log entries detail the differences in this invoked 
+endorser's response. initial-endorser="127.0.0.1:17051 (Org1MSP)" invoked-endorser="127.0.0.1:17061 (Org2MSP)"
+WARN Proposal response mismatch: initial-endorser="127.0.0.1:17051 (Org1MSP)" invoked-endorser="127.0.0.1:17061 
+(Org2MSP)" type="write value mismatch" namespace=sotaisan key=t initial-endorser-value=1797641081946604805 
+invoked-endorser-value=1797641081948396628
+WARN ProposalResponsePayloads do not match. See [gateway.responsechecker] log warnings for details.
+WARN Compared to the initial endorser's response, the following log entries detail the differences in this invoked 
+endorser's response. initial-endorser="127.0.0.1:17051 (Org1MSP)" invoked-endorser="127.0.0.1:17071 (Org3MSP)"
+WARN Proposal response mismatch: initial-endorser="127.0.0.1:17051 (Org1MSP)" invoked-endorser="127.0.0.1:17071 
+(Org3MSP)" type="write value mismatch" namespace=sotaisan key=t initial-endorser-value=1797641081946604805 
+invoked-endorser-value=1797641081950265465

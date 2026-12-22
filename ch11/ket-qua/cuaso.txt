@@ -1,0 +1,8 @@
+== dấu thời gian lùi 20 phút (peer.authentication.timewindow = 15m)
+  lỗi gRPC        Unknown: request unauthorized due to incorrect timestamp 2026-12-21T13:43:50Z, peer time 2026-12-21T14:03:50Z, peer.authentication.timewindow 15m0s
+  phản hồi        không có
+== dấu thời gian lùi 10 phút
+  lỗi gRPC        không
+  Response        status=200 message="" payload="\b\x02\x12 \xb6\x97\x05j\xae\xfd\tЌ\x19\xf8\xfe;\xc7\xf0\xa4\xf5\x93\aݡ\x1e\v\x90\x1c\"\x8d\xc1DI8\x86\x1a \x91\x15\x02E\xa59X\xbaͫe\x95\xe4\xaf\xd6\xcf\xc0\x8a\xf9\xa3\xa8^\xff\x9e
+  Payload         128 byte, SHA-256 bắt đầu bằng 7987314e
+  Endorsement     người ký thuộc Org1MSP (822 byte), chữ ký 71 byte

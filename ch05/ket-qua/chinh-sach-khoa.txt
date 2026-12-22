@@ -1,0 +1,23 @@
+1. Khóa p chưa có chính sách riêng; giao dịch đặt chính sách theo khóa: chỉ cần Org3
+  lỗi gRPC        không
+  Interest        {"chaincodes":[{"name":"sotaisan"}]}
+      siêu dữ liệu "p": VALIDATION_PARAMETER (25 byte)
+  giao dịch: Envelope.payload 3882 byte, chữ ký của người gửi 0 byte, 1 hành động, 2 chứng thực: Org1MSP, Org3MSP
+  Submit và CommitStatus: khối 22, mã kiểm tra VALID
+2. Ghi khóa p sau khi chính sách theo khóa có hiệu lực
+  lỗi gRPC        không
+  Interest        {"chaincodes":[{"name":"sotaisan", "keyPolicies":[{"rule":{"nOutOf":{"n":1, 
+"rules":[{"signedBy":0}]}}, "identities":[{"principal":"CgdPcmczTVNQEAM="}]}], "disregardNamespacePolicy":true}]}
+  giao dịch: Envelope.payload 2906 byte, chữ ký của người gửi 0 byte, 1 hành động, 1 chứng thực: Org3MSP
+  Submit và CommitStatus: khối 23, mã kiểm tra VALID
+3. Ghi khóa p và khóa q (q không có chính sách riêng)
+  lỗi gRPC        không
+  Interest        {"chaincodes":[{"name":"sotaisan", "keyPolicies":[{"rule":{"nOutOf":{"n":1, 
+"rules":[{"signedBy":0}]}}, "identities":[{"principal":"CgdPcmczTVNQEAM="}]}]}]}
+  giao dịch: Envelope.payload 3838 byte, chữ ký của người gửi 0 byte, 1 hành động, 2 chứng thực: Org1MSP, Org3MSP
+  Submit và CommitStatus: khối 24, mã kiểm tra VALID
+4. Ghi khóa p, yêu cầu nêu tổ chức chứng thực là Org1 và Org2
+  giao dịch: Envelope.payload 3802 byte, chữ ký của người gửi 0 byte, 1 hành động, 2 chứng thực: Org1MSP, Org2MSP
+  Submit và CommitStatus: khối 25, mã kiểm tra ENDORSEMENT_POLICY_FAILURE
+5. xemcs p:
+  Evaluate: status=200 payload="Org3MSP"

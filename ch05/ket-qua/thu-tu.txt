@@ -1,0 +1,5 @@
+    không gian tên "sotaisan" (29 byte)
+      đọc  "m"                                phiên bản: không có
+      ghi  "a2"                               = "2"
+      xóa  "y"
+      ghi  "z"                                = "3"

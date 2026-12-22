@@ -1,0 +1,34 @@
+$ osnadmin channel list
+Status: 200
+{
+	"systemChannel": null,
+	"channels": [
+		{
+			"name": "mangthu",
+			"url": "/participation/v1/channels/mangthu"
+		}
+	]
+}
+
+$ osnadmin channel list --channelID mangthu
+Status: 200
+{
+	"name": "mangthu",
+	"url": "/participation/v1/channels/mangthu",
+	"consensusRelation": "consenter",
+	"status": "active",
+	"height": 1
+}
+
+$ osnadmin channel join --channelID mangthu --config-block genesis.block
+Status: 405
+{
+	"error": "cannot join: channel already exists"
+}
+
+$ osnadmin channel remove --channelID khongco
+Status: 404
+{
+	"error": "cannot remove: channel does not exist"
+}
+

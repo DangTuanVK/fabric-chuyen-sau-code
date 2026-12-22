@@ -1,0 +1,5 @@
+#!/bin/bash
+# build <thư mục mã> <thư mục metadata> <thư mục kết quả>: gói chỉ chứa connection.json, chép sang.
+set -euo pipefail
+[ -f "$1/connection.json" ] || { >&2 echo "thiếu connection.json"; exit 1; }
+cp "$1/connection.json" "$3/connection.json"

@@ -1,0 +1,13 @@
+== Mục 5.12: khối 7 gồm T0..T3 đụng cùng khoá acct ==
+  T0: VALID
+  T1: MVCC_READ_CONFLICT
+  T2: VALID
+  T3: MVCC_READ_CONFLICT
+  phiên bản acct sau khối 7: (7, 2); log1 tồn tại: False
+== Biến thể 2: T4 ở khối 8 đọc acct phiên bản cũ (5,2) ==
+  T4: MVCC_READ_CONFLICT
+== Lịch tuần tự tương đương của khối 7: T0 -> T2, acct = 50 ==
+== Thông lượng: 10 giao dịch/khối, 20 khối ==
+  khoá nóng:     20/200 cam kết (10.0%)
+  khoá phân mảnh: 200/200 cam kết (100.0%)
+OK

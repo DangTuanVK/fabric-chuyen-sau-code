@@ -1,0 +1,7 @@
+== peer
+INFO [certmonitor] The enrollment certificate will expire on 2036-12-18 13:58:00 +0000 UTC
+INFO [certmonitor] The server TLS certificate will expire on 2036-12-18 13:58:00 +0000 UTC
+== nút sắp thứ tự
+INFO [certmonitor] The enrollment certificate will expire on 2036-12-18 13:58:00 +0000 UTC
+INFO [certmonitor] The server TLS certificate will expire on 2036-12-18 13:58:00 +0000 UTC
+INFO [certmonitor] The client TLS certificate will expire on 2036-12-18 13:58:00 +0000 UTC

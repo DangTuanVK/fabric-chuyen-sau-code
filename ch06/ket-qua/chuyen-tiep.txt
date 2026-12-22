@@ -1,0 +1,6 @@
+lãnh đạo là nút 1; gửi 12 thông điệp tới nút 2:
+  gửi tới 127.0.0.1:17120: mỗi phong bì 1049 byte (Payload + Signature), 5 ms
+    12 lần: SUCCESS
+   khối 12: 10 giao dịch, 10536 byte, từ f-0000 tới f-0009
+   khối 13: 2 giao dịch, 2107 byte, từ f-0010 tới f-0011
+  Deliver kết thúc với trạng thái SUCCESS

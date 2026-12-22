@@ -1,0 +1,15 @@
+NodeOUs bật, admincerts rỗng:
+  OU=client              Validate=có    MEMBER=có ADMIN=không CLIENT=có PEER=không ORDERER=không
+  OU=peer                Validate=có    MEMBER=có ADMIN=không CLIENT=không PEER=có ORDERER=không
+  OU=admin               Validate=có    MEMBER=có ADMIN=có CLIENT=không PEER=không ORDERER=không
+  OU=orderer             Validate=có    MEMBER=có ADMIN=không CLIENT=không PEER=không ORDERER=có
+  không có OU            Validate=không MEMBER=không ADMIN=không CLIENT=không PEER=không ORDERER=không
+  OU=client và OU=peer   Validate=không MEMBER=không ADMIN=không CLIENT=không PEER=không ORDERER=không
+  OU=ketoan              Validate=không MEMBER=không ADMIN=không CLIENT=không PEER=không ORDERER=không
+NodeOUs bật, admincerts chứa một chứng thư OU=client:
+  chứng thư trong admincerts Validate=có    MEMBER=có ADMIN=có CLIENT=có PEER=không ORDERER=không
+NodeOUs tắt, admincerts chứa một chứng thư:
+  chứng thư trong admincerts Validate=có    MEMBER=có ADMIN=có CLIENT=không PEER=không ORDERER=không
+  OU=peer                Validate=có    MEMBER=có ADMIN=không CLIENT=không PEER=không ORDERER=không
+  không có OU            Validate=có    MEMBER=có ADMIN=không CLIENT=không PEER=không ORDERER=không
+NodeOUs tắt, admincerts rỗng: Setup lỗi: administrators must be declared when no admin ou classification is set

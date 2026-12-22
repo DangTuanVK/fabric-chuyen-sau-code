@@ -1,0 +1,20 @@
+P = OutOf(2, 'Org1.admin', AND('Org2.member','Org3.member'), OR('Org4.member','Org1.member'))
+identities = [0: Org2.member; 1: Org3.member; 2: Org4.member; 3: Org1.member; 4: Org1.admin]
+rule = NOutOf(2, [SignedBy(4), NOutOf(2, [SignedBy(0), SignedBy(1)]), NOutOf(1, [SignedBy(2), SignedBy(3)])])
+AND('A.member','B.member')         -> NOutOf(2, [SignedBy(0), SignedBy(1)])
+OR('A.member','B.member')          -> NOutOf(1, [SignedBy(0), SignedBy(1)])
+OutOf(3, 'A.member','B.member')    -> NOutOf(3, [SignedBy(0), SignedBy(1)])
+OutOf(0, 'A.member','B.member')    -> NOutOf(0, [SignedBy(0), SignedBy(1)])
+Đánh giá P:
+  {Org1 admin, Org4 peer}              -> thỏa=true
+  {Org1 admin}                         -> thỏa=false
+  {Org2 peer, Org3 peer, Org1 client}  -> thỏa=true
+  {Org2 peer, Org1 admin}              -> thỏa=false
+  {Org1 admin, Org1 client}            -> thỏa=true
+  {Org1 client, Org1 admin}            -> thỏa=true
+Thứ tự nhánh:
+  AND(OR('A.member','B.member'), 'A.member')   {a, b}       -> thỏa=false
+  AND('A.member', OR('A.member','B.member'))   {a, b}       -> thỏa=true
+  AND(OR('A.member','B.member'), 'A.member')   {a, a2, b}   -> thỏa=true
+  OutOf(2, 'A.member', 'A.member', 'A.member') {a}          -> thỏa=false
+  OutOf(2, 'A.member', 'A.member', 'A.member') {a, a2}      -> thỏa=true

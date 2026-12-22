@@ -1,0 +1,27 @@
+Org1$ approveformyorg --sequence 1 --package-id <gói của Org1>
+txid [...27b77992] committed with status (VALID) at 127.0.0.1:17051
+Org1$ checkcommitreadiness --sequence 1
+{"approvals": {"Org1MSP": true,"Org2MSP": false}}
+Org1$ commit --sequence 1   (Org2 chưa phê duyệt)
+Error: failed to create signed transaction: proposal response was not successful, error code 500, msg failed to 
+invoke backing implementation of 'CommitChaincodeDefinition': chaincode definition not agreed to by this org (Org2MSP)
+Org2$ approveformyorg --sequence 3
+Error: proposal failed with status: 500 - failed to invoke backing implementation of 
+'ApproveChaincodeDefinitionForMyOrg': requested sequence 3 is larger than the next available sequence number 1
+Org2$ approveformyorg --sequence 1 --package-id <gói của Org2>
+txid [...9f1f70d1] committed with status (VALID) at 127.0.0.1:17061
+Org2$ approveformyorg --sequence 1   (lặp lại, không đổi gì)
+Error: proposal failed with status: 500 - failed to invoke backing implementation of 
+'ApproveChaincodeDefinitionForMyOrg': attempted to redefine uncommitted sequence (1) for namespace sotaisan with 
+unchanged content
+Org1$ commit --sequence 1
+txid [...fc3f7ba5] committed with status (VALID) at 127.0.0.1:17051
+txid [...fc3f7ba5] committed with status (VALID) at 127.0.0.1:17061
+Org1$ querycommitted
+Committed chaincode definition for chaincode 'sotaisan' on channel 'kenh4':
+Version: 1.0, Sequence: 1, Endorsement Plugin: escc, Validation Plugin: vscc, Approvals: [Org1MSP: true, Org2MSP: 
+true]
+Org1$ commit --sequence 1   (lần hai)
+Error: proposal failed with status: 500 - failed to invoke backing implementation of 'CommitChaincodeDefinition': 
+requested sequence is 1, but new definition must be sequence 2
+chiều cao sổ cái: "height":4

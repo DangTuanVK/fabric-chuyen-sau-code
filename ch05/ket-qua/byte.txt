@@ -1,0 +1,13 @@
+peer của Org1 (đọc trước): ProposalResponsePayload 183 byte, SHA-256 0bf78bdd851dc150...
+  KVRWSet của sotaisan, 37 byte:
+    reads  0a 07 | 0a 01 61 12 02 08 05
+    reads  0a 07 | 0a 01 62 12 02 08 06
+    writes 1a 07 | 0a 01 61 1a 02 39 30
+    writes 1a 08 | 0a 01 62 1a 03 32 31 30
+peer của Org2 (đọc sau): ProposalResponsePayload 183 byte, SHA-256 4b1914fbda3beee0...
+  KVRWSet của sotaisan, 37 byte:
+    reads  0a 07 | 0a 01 61 12 02 08 05
+    reads  0a 07 | 0a 01 62 12 02 08 07
+    writes 1a 07 | 0a 01 61 1a 02 39 30
+    writes 1a 08 | 0a 01 62 1a 03 32 31 30
+hai payload cùng dài 183 byte, khác nhau ở 1 byte, tại vị trí [129] (đếm từ 0): 06 và 07

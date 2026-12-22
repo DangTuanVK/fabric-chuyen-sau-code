@@ -1,0 +1,22 @@
+sequence: 0
+Channel/  (version 0, mod_policy Admins)
+    values:   BlockDataHashingStructure (v0), Capabilities (v0), HashingAlgorithm (v0)
+    policies: Admins, Readers, Writers
+    Application/  (version 0, mod_policy Admins)
+        values:   Capabilities (v0)
+        policies: Admins, Endorsement, LifecycleEndorsement, Readers, Writers
+        Org1MSP/  (version 0, mod_policy Admins)
+            values:   MSP (v0)
+            policies: Admins, Endorsement, Readers, Writers
+        Org2MSP/  (version 0, mod_policy Admins)
+            values:   MSP (v0)
+            policies: Admins, Endorsement, Readers, Writers
+        Org3MSP/  (version 0, mod_policy Admins)
+            values:   MSP (v0)
+            policies: Admins, Endorsement, Readers, Writers
+    Orderer/  (version 0, mod_policy Admins)
+        values:   BatchSize (v0), BatchTimeout (v0), Capabilities (v0), ChannelRestrictions (v0), ConsensusType (v0)
+        policies: Admins, BlockValidation, Readers, Writers
+        OrdererOrg/  (version 0, mod_policy Admins)
+            values:   Endpoints (v0), MSP (v0)
+            policies: Admins, Readers, Writers

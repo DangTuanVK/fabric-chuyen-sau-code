@@ -1,0 +1,13 @@
+thông điệp 120.000 byte (AbsoluteMaxBytes = 102.400):
+    1 lần: BAD_REQUEST (message payload is 120953 bytes and exceeds maximum allowed 102400 bytes)
+kênh không tồn tại, Broadcast:
+    1 lần: BAD_REQUEST (channel does not exist)
+kênh không tồn tại, Deliver:
+  Deliver kết thúc với trạng thái NOT_FOUND
+người gửi là một peer (không thỏa Writers), Broadcast:
+    1 lần: FORBIDDEN (implicit policy evaluation failed - 0 sub-policies were satisfied, but this policy requires 1 
+of the 'Writers' sub-policies to be satisfied: permission denied)
+2 thông điệp 120.000 byte trên cùng một luồng:
+    1 lần: BAD_REQUEST (message payload is 120952 bytes and exceeds maximum allowed 102400 bytes)
+Deliver với khối đầu lớn hơn chiều cao:
+  Deliver kết thúc với trạng thái NOT_FOUND

@@ -1,0 +1,11 @@
+06:51:31.225 lifecycle update -> Updating cached definition for chaincode 'sotaisan' on channel 'kenh4'
+06:51:31.225 lifecycle update -> Chaincode with package ID 'sotaisan_org1:...74714767' now available on channel kenh4 for chaincode definition sotaisa
+06:51:31.226 kvledger commit -> [kenh4] Committed block [3] with 1 transaction(s)
+06:51:31.227 chaincode handleMessage -> [] Fabric side handling ChaincodeMessage of type: REGISTER in state created
+06:51:31.227 chaincode HandleRegister -> Received REGISTER in state created
+06:51:31.227 chaincode Register -> registered handler complete for chaincode sotaisan_org1:...74714767
+06:51:31.227 chaincode HandleRegister -> Got REGISTER for chaincodeID = sotaisan_org1:...74714767, sending back REGISTERED
+06:51:31.227 chaincode HandleRegister -> Changed state to established for sotaisan_org1:...74714767
+06:51:31.227 chaincode sendReady -> sending READY for chaincode sotaisan_org1:...74714767
+06:51:31.227 chaincode sendReady -> Changed to state ready for chaincode sotaisan_org1:...74714767
+06:51:31.227 chaincode Launch -> launch complete

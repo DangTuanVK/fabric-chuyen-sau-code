@@ -1,0 +1,18 @@
+TN2a. Chỉ quản trị viên Org1 ký và gửi:
+Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'kenh3': error 
+authorizing update: error validating DeltaSet: policy for [Group]  /Channel/Application not satisfied: 
+implicit policy evaluation failed - 1 sub-policies were satisfied, but this policy requires 2 of the 'Admins' 
+sub-policies to be satisfied
+TN2b. Quản trị viên Org2 ký, quản trị viên Org1 ký và gửi:
+Successfully submitted channel update
+Sau TN2:
+khối mới nhất: số 2, 41240 byte, 1 giao dịch loại CONFIG, LAST_CONFIG = 2
+sequence: 2
+    Application/  (version 1, mod_policy Admins)
+        Org1MSP/  (version 0, mod_policy Admins)
+        Org2MSP/  (version 0, mod_policy Admins)
+        Org3MSP/  (version 0, mod_policy Admins)
+        Org4MSP/  (version 0, mod_policy Admins)
+peer0.org1: "height":3
+phong bì cập nhật TN1: 94 byte; phong bì TN2 chưa ký: 5955 byte, đã có chữ ký Org2: 7821 byte
+số chữ ký trong last_update của khối mới nhất: 2

@@ -1,0 +1,7 @@
+consensus_BFT_cluster_size{channel="kenh7"} 4
+consensus_BFT_committed_block_number{channel="kenh7"} 6
+consensus_BFT_is_leader{channel="kenh7"} 1
+consensus_BFT_leader_id{channel="kenh7"} 1
+consensus_smartbft_blacklist_count{channel="kenh7"} 0
+consensus_smartbft_pool_count_of_elements{channel="kenh7"} 0
+consensus_smartbft_view_number{channel="kenh7"} 0

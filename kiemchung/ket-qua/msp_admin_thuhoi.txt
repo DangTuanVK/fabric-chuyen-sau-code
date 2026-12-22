@@ -1,0 +1,10 @@
+KETQUA NodeOUs bật, không CRL: Validate=<nil> ADMIN=<nil>
+KETQUA NodeOUs tắt, admin trong CRL: Setup lỗi: admin 0 is invalid: could not validate identity against certification chain: The certificate has been revoked
+KETQUA NodeOUs bật, admin trong CRL: Setup lỗi: <nil>
+KETQUA NodeOUs bật, admin trong CRL: Validate lỗi: could not validate identity against certification chain: The certificate has been revoked
+KETQUA NodeOUs bật, admin trong CRL: principal ADMIN lỗi: <nil>
+KETQUA NodeOUs bật, admin trong CRL: principal MEMBER lỗi: could not validate identity against certification chain: The certificate has been revoked
+KETQUA NodeOUs bật, admin trong CRL: principal CLIENT lỗi: The identity is not valid under this MSP [Org1MSP]: could not validate identity against certification chain: The certificate has been revoked
+--- PASS: TestSachAdminBiThuHoi
+PASS
+ok  	github.com/hyperledger/fabric/msp

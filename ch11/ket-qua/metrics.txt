@@ -1,0 +1,14 @@
+== peer /metrics (trích)
+fabric_version{version="v3.1.5"} 1
+ledger_blockchain_height{channel="mangthu"} 1
+ledger_transaction_count{chaincode="unknown",channel="mangthu",transaction_type="CONFIG",validation_code="VALID"} 1
+== nút sắp thứ tự /metrics (trích)
+consensus_etcdraft_active_nodes{channel="mangthu"} 1
+consensus_etcdraft_cluster_size{channel="mangthu"} 1
+consensus_etcdraft_committed_block_number{channel="mangthu"} 0
+consensus_etcdraft_is_leader{channel="mangthu"} 1
+fabric_version{version="v3.1.5"} 1
+participation_consensus_relation{channel="mangthu"} 1
+participation_status{channel="mangthu"} 1
+== số dòng đo lường
+peer: 127  nút sắp thứ tự: 205

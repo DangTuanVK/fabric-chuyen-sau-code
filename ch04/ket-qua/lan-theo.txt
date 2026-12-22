@@ -1,0 +1,19 @@
+Phía chaincode:
+  main.SoTaiSan.Invoke                                 sachcc/main.go:113
+  shim.(*Handler).handleTransaction                    (shim) shim/handler.go:222
+  shim.(*Handler).handleStubInteraction                (shim) shim/handler.go:168
+  created by shim.(*Handler).handleReady               (shim) shim/handler.go:782
+Phía peer, đường thứ 1:
+  core/chaincode.(*Handler).Execute                                core/chaincode/handler.go:1423
+  core/chaincode.(*ChaincodeSupport).execute                       core/chaincode/chaincode_support.go:286
+  core/chaincode.(*ChaincodeSupport).Invoke                        core/chaincode/chaincode_support.go:216
+  core/chaincode.(*ChaincodeSupport).Execute                       core/chaincode/chaincode_support.go:169
+  core/endorser.(*SupportImpl).Execute                             core/endorser/support.go:126
+  core/endorser.(*Endorser).callChaincode                          core/endorser/endorser.go:120
+  core/endorser.(*Endorser).simulateProposal                       core/endorser/endorser.go:187
+  core/endorser.(*Endorser).ProcessProposalSuccessfullyOrError     core/endorser/endorser.go:409
+  core/endorser.(*Endorser).ProcessProposal                        core/endorser/endorser.go:350
+  core/handlers/auth/filter.(*timewindowCheckFilter).ProcessProposal core/handlers/auth/filter/timewindow.go:68
+  core/handlers/auth/filter.(*expirationCheckFilter).ProcessProposal core/handlers/auth/filter/expiration.go:61
+  core/handlers/auth/filter.(*filter).ProcessProposal              core/handlers/auth/filter/filter.go:32
+  internal/peer/node.serve.unaryGrpcLimiter.func13                 internal/peer/node/grpc_limiters.go:56

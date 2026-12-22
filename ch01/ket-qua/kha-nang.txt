@@ -1,0 +1,4 @@
+/Channel/Capabilities:             V3_0
+/Channel/Orderer/Capabilities:     V2_0
+/Channel/Application/Capabilities: V2_5
+ConsensusType: etcdraft

@@ -1,0 +1,11 @@
+trước: khối đã ghi 8, view 3; gửi 2 phong bì loại MESSAGE tới các nút 2 3 4:
+    127.0.0.1:17220: 2 lần SUCCESS
+    127.0.0.1:17230: 2 lần SUCCESS
+    127.0.0.1:17240: 2 lần SUCCESS
+3 giây sau, gửi 5 giao dịch ENDORSER_TRANSACTION hợp lệ:
+  gửi 5 phong bì tới 3 nút, mỗi phong bì 1050 byte (Payload + Signature)
+33 giây sau: khối đã ghi 8, view 5, số yêu cầu trong hàng đợi 12
+số dòng 'bad proposal' trong nhật ký của nút 2: 622
+cảnh báo trong nhật ký (mỗi loại một dòng):
+  processProposal: 2 received bad proposal from 2: only endorser transactions can be sent with other transactions
+  verifyProposal: Received bad proposal: only endorser transactions can be sent with other transactions

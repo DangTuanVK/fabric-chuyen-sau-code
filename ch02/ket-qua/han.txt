@@ -1,0 +1,4 @@
+chứng thư đang có hiệu lực:              x509.Verify với giờ hiện tại: hợp lệ  | MSP: hợp lệ
+chứng thư đã hết hạn 30 ngày:            x509.Verify với giờ hiện tại: lỗi     | MSP: hợp lệ
+chứng thư chưa tới ngày hiệu lực:        x509.Verify với giờ hiện tại: lỗi     | MSP: hợp lệ
+chứng thư cấp trước khi CA có hiệu lực:  x509.Verify với giờ hiện tại: hợp lệ  | MSP: lỗi: the supplied identity is not valid: x509: certificate has expired or is not yet valid

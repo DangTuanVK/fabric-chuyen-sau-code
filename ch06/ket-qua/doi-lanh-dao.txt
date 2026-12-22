@@ -1,0 +1,7 @@
+  gửi tới một nút còn lại 1 giây sau khi dừng lãnh đạo:
+      1 lần: SERVICE_UNAVAILABLE (EOF)
+lần 1: dừng nút 1 (lãnh đạo ở term 2); nút 3 thành lãnh đạo ở term 3 sau 5518 ms, sau 1 lần ứng cử
+lần 2: dừng nút 3 (lãnh đạo ở term 3); nút 2 thành lãnh đạo ở term 4 sau 10976 ms, sau 2 lần ứng cử
+lần 3: dừng nút 2 (lãnh đạo ở term 4); nút 3 thành lãnh đạo ở term 5 sau 8547 ms, sau 1 lần ứng cử
+lần 4: dừng nút 3 (lãnh đạo ở term 5); nút 1 thành lãnh đạo ở term 6 sau 7375 ms, sau 1 lần ứng cử
+lần 5: dừng nút 1 (lãnh đạo ở term 6); nút 2 thành lãnh đạo ở term 7 sau 8106 ms, sau 1 lần ứng cử

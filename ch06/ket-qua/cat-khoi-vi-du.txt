@@ -1,0 +1,10 @@
+thông điệp 1 ( 300 byte): cắt không;                   đang chờ [300], pending=true
+thông điệp 2 ( 400 byte): cắt không;                   đang chờ [300 400], pending=true
+thông điệp 3 ( 500 byte): cắt [300, 400];              đang chờ [500], pending=true
+thông điệp 4 ( 200 byte): cắt không;                   đang chờ [500 200], pending=true
+thông điệp 5 (1500 byte): cắt [500, 200] và [1500];    đang chờ [], pending=false
+thông điệp 6 ( 100 byte): cắt không;                   đang chờ [100], pending=true
+thông điệp 7 ( 100 byte): cắt không;                   đang chờ [100 100], pending=true
+thông điệp 8 ( 100 byte): cắt không;                   đang chờ [100 100 100], pending=true
+thông điệp 9 ( 100 byte): cắt [100, 100, 100, 100];    đang chờ [], pending=false
+Cut() khi hết giờ: []

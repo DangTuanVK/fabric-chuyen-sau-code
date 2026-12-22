@@ -1,0 +1,31 @@
+1. Thêm nút 4 khi nút 2 đang dừng (2 trong 3 nút hoạt động):
+  Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'kenh6': consensus 
+metadata update for channel config update is invalid: 2 out of 3 nodes are alive, configuration will result in 
+quorum loss
+2. Thêm nút 4 khi cả ba nút hoạt động:
+  Successfully submitted channel update
+  khối mới nhất, đọc từ nút 1: consenter_ids [1 2 3 4], next_consenter_id 5
+  osnadmin channel join trên nút 4: Status: 201{"name": "kenh6","url": "/participation/v1/channels/kenh6","consensusRelation": "consenter","status": "onboarding","height": 0}
+  12 giây sau: {"name": "kenh6","url": "/participation/v1/channels/kenh6","consensusRelation": "consenter","status": "active","height": 77}
+  số đo của lãnh đạo: consensus_etcdraft_active_nodes{channel="kenh6"} 4 consensus_etcdraft_cluster_size{channel="kenh6"} 4 
+3. Thay hai nút trong một cập nhật (bớt nút 2 và nút 3):
+  Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'kenh6': consensus 
+metadata update for channel config update is invalid: update of more than one consenter at a time is not supported, 
+requested changes: add 0 node(s), remove 2 node(s)
+4. Bớt nút 1:
+  Successfully submitted channel update
+  lãnh đạo trước cập nhật: nút 1; sau cập nhật: nút 2; khối mới nhất: consenter_ids [2 3 4], next_consenter_id 5
+  nhật ký của nút 1:
+    09:27:28.751 checkForEvictionNCertRotation: Detected eviction of ourselves from the configuration channel=kenh6 node=1
+    09:27:28.751 abdicateLeadership: Transferring leadership to 2 channel=kenh6 node=1
+    09:27:28.751 abdicateLeadership: Will wait 5s time to abdicate channel=kenh6 node=1
+    09:27:28.751 stepLeader: 1 [term 9] starts to transfer leadership to 2 channel=kenh6 node=1
+    09:27:28.752 becomeFollower: 1 became follower at term 10 channel=kenh6 node=1
+    09:27:28.753 abdicateLeadership: Leader has been transferred from 1 to 2 channel=kenh6 node=1
+    09:27:28.753 func1: abdicateLeader took 2.036116ms channel=kenh6 node=1
+    09:27:28.757 stepFollower: 1 not forwarding to leader 2 at term 10; dropping proposal channel=kenh6 node=1
+  osnadmin channel list trên nút 1: {"name": "kenh6","url": "/participation/v1/channels/kenh6","consensusRelation": "follower","status": "active","height": 78}
+5. Thêm lại nút 1:
+  Successfully submitted channel update
+  khối mới nhất: consenter_ids [2 3 4 5], next_consenter_id 6
+  osnadmin channel list trên nút 1: {"name": "kenh6","url": "/participation/v1/channels/kenh6","consensusRelation": "consenter","status": "active","height": 79}

@@ -1,0 +1,6 @@
+$ sachgw denghi chuyen a b 10
+txid            0e52f2c5...0b93dfb7
+nonce           49392269a7a2207f4f850c19b443c08b6627f203c0e1864c (24 byte)
+creator         822 byte, MSP Org1MSP
+SHA-256(nonce || creator) = 0e52f2c5...0b93dfb7
+kích thước      channel_header 102, signature_header 851, payload 38, proposal_bytes 1001, chữ ký 71 byte

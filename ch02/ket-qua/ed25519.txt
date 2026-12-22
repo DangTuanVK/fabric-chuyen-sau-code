@@ -1,0 +1,7 @@
+MSPv1_4_3 (kênh V2_0): định danh ECDSA P-256: hợp lệ; định danh Ed25519: lỗi: could not validate identity's public key algorithm: Ed25519 is not supported
+MSPv3_0 (kênh V3_0):   định danh ECDSA P-256: hợp lệ; định danh Ed25519: hợp lệ
+ECDSA: chữ ký 71 byte (DER), Verify: hợp lệ
+Ed25519: chữ ký 64 byte, Verify: hợp lệ
+Ed25519 ký lên SHA-256(thông điệp) thay cho thông điệp, Verify: lỗi: The signature is invalid
+thời gian Verify trung bình trên 3000 lần: ECDSA P-256 80.1 µs, Ed25519 56.2 µs
+trung bình trên 300 lần, không qua lớp đệm: DeserializeIdentity 113 µs, Validate lần đầu 165 µs, Validate lần hai 50 ns

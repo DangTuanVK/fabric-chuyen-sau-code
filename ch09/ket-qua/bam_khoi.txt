@@ -1,0 +1,20 @@
+== Băm khối (ví dụ đồ chơi: hai khối) ==
+  DataHash_0 = 9bf0fbe5668e90549a78afe9419c24d31c6d94d8745115d08492f95ccb0a2cc6
+  header_0 (DER) = 3027020100040004209bf0fbe5668e90549a78afe9419c24d31c6d94d8745115d08492f95ccb0a2cc6
+  H_0 = 804bd5765db912f2946534b3ebc84d3e010e518696bdc30211e04e82fa30c402
+  DataHash_1 = 27ca64c092a959c7edc525ed45e845b1de6a7590d173fd2fad9133c8a779a1e3
+  H_1 = 70cc54dd031b00b4c876ba449f0a0b8078f3854dc57de331a61806ad70a9bdd1
+== Băm dữ liệu: nối không phân cách ==
+  DataHash([ab, c])  = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+  DataHash([a, bc])  = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+== Mã hóa số giữ thứ tự opv(n) ==
+  opv(0) = 00
+  opv(1) = 0101
+  opv(255) = 01ff
+  opv(256) = 020100
+  opv(70000) = 03011170
+== Khóa trạng thái LevelDB (basic/asset1) ==
+  64626173696300617373657431
+== Khóa lịch sử (basic/asset1, khối 7, giao dịch 2) ==
+  62617369630001066173736574310001070102
+OK

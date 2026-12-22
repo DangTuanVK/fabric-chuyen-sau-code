@@ -1,0 +1,16 @@
+TN1a. Quản trị viên Org1 gửi:
+Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'kenh3': error 
+authorizing update: error validating DeltaSet: policy for [Value]  /Channel/Orderer/BatchSize not satisfied: 
+implicit policy evaluation failed - 0 sub-policies were satisfied, but this policy requires 1 of the 'Admins' 
+sub-policies to be satisfied
+TN1b. Quản trị viên OrdererOrg gửi:
+Successfully submitted channel update
+TN1c. Quản trị viên OrdererOrg gửi lại cùng phong bì:
+Error: got unexpected status: BAD_REQUEST -- error applying config update to existing channel 'kenh3': error 
+authorizing update: error validating DeltaSet: attempt to set key [Value]  /Channel/Orderer/BatchSize to 
+version 1, but key is at version 1
+Sau TN1:
+khối mới nhất: số 1, 28820 byte, 1 giao dịch loại CONFIG, LAST_CONFIG = 1
+sequence: 1
+    Orderer/  (version 0, mod_policy Admins)
+        values:   BatchSize (v1), BatchTimeout (v0), Capabilities (v0), ChannelRestrictions (v0), ConsensusType (v0)

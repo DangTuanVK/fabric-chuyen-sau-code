@@ -1,0 +1,9 @@
+ngưỡng ANY:      n=0:0  n=1:1  n=2:1  n=3:1  n=4:1  n=5:1  n=6:1  n=7:1  n=8:1
+ngưỡng ALL:      n=0:0  n=1:1  n=2:2  n=3:3  n=4:4  n=5:5  n=6:6  n=7:7  n=8:8
+ngưỡng MAJORITY: n=0:0  n=1:1  n=2:2  n=3:2  n=4:3  n=5:3  n=6:4  n=7:4  n=8:5
+MAJORITY, 3 nhóm con, 1 nhóm thỏa: không thỏa
+MAJORITY, 3 nhóm con, 2 nhóm thỏa: thỏa
+MAJORITY, 3 nhóm con trong đó 1 nhóm không khai chính sách con: ngưỡng 2 trên 3; 1 nhóm thỏa: không thỏa
+MAJORITY, 3 nhóm con trong đó 1 nhóm không khai chính sách con; 2 nhóm thỏa: thỏa
+MAJORITY, 4 nhóm con, 2 nhóm thỏa: không thỏa
+ALL, 0 nhóm con: thỏa;  MAJORITY, 0 nhóm con: thỏa

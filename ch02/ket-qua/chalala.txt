@@ -1,0 +1,3 @@
+MSP có rCA và iCA: A (do iCA ký): hợp lệ
+MSP có rCA và iCA: B (do rCA ký trực tiếp): lỗi: could not obtain certification chain: invalid validation chain. Parent certificate should be a leaf of the certification tree
+MSP chỉ có rCA: B (do rCA ký trực tiếp): hợp lệ

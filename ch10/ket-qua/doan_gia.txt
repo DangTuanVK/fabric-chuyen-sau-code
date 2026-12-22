@@ -1,0 +1,14 @@
+== Băm của vài giá trị (đối chiếu hash_ch10_test.go) ==
+  SHA-256('asset1') = 8e3dd2ea9ff3da70862a52621f7c1dc81c2b184cb886a324a3f430ec11efd3f2
+  SHA-256('100') = ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306
+  SHA-256('101') = 16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44
+  SHA-256('') = e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+== Tấn công: dò giá bí mật từ value_hash trên khối ==
+  value_hash trên khối = ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306
+  dò trong miền [1, 10^6]: tìm ra giá = 100  (0.00 s)
+== Phòng thủ: thêm muối (salt) như asset-transfer-secured-agreement ==
+  value_hash có muối = f8bcde1048d2875d502a3559901be0c43ea4e3360f8c810e2ff518d9496b9908
+  dò cùng miền [1, 10^6]: thất bại (quét hết 10^6 giá trị trong 0.89 s)
+== Rò rỉ sự tồn tại qua key_hash ==
+  key_hash('asset1') = 8e3dd2ea9ff3da70862a52621f7c1dc81c2b184cb886a324a3f430ec11efd3f2
+OK

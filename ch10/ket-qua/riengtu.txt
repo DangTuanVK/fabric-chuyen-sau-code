@@ -1,0 +1,17 @@
+== btl_ch10 (exit 0)
+KETQUA ghi o khoi 100, BTL 3 -> het han o khoi 104
+KETQUA ghi o khoi 102, BTL 3 -> het han o khoi 106
+KETQUA ghi o khoi 100, BTL 10 -> het han o khoi 111
+KETQUA ghi o khoi 100, BTL 1000000 -> het han o khoi 1000101
+KETQUA BTL 0 (defaultBTL = MaxUint64) -> het han o khoi 18446744073709551615 (MaxUint64: true)
+--- PASS: TestSachHetHan
+PASS
+ok  	github.com/hyperledger/fabric/core/ledger/pvtdatapolicy
+== hash_ch10 (exit 0)
+KETQUA key_hash(asset1) 8e3dd2ea9ff3da70862a52621f7c1dc81c2b184cb886a324a3f430ec11efd3f2
+KETQUA value_hash("100") ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306
+KETQUA value_hash("101") 16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44
+KETQUA value_hash("") e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+--- PASS: TestSachBamRiengTu
+PASS
+ok  	github.com/hyperledger/fabric/core/ledger/util

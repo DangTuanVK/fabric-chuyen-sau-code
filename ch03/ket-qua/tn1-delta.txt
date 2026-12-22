@@ -1,0 +1,4 @@
+Loại     Phần tử                                        Tập đọc  Tập ghi  Trong tập thay đổi
+Group    /Channel                                       0        0        không
+Group    /Channel/Orderer                               0        0        không
+Value    /Channel/Orderer/BatchSize                     -        1        có

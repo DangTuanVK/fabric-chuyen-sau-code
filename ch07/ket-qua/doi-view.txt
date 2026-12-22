@@ -1,0 +1,19 @@
+trước khi dừng: view 0, lãnh đạo là nút 1, khối đã ghi 7
+dừng lãnh đạo; 1 giây sau gửi 4 giao dịch nhãn s tới ba nút còn lại:
+    127.0.0.1:17220: 4 lần SUCCESS
+    127.0.0.1:17230: 4 lần SUCCESS
+    127.0.0.1:17240: 4 lần SUCCESS
+nút 2 chuyển sang view 3 sau 46194 ms; lãnh đạo mới là nút 4
+khối đầu tiên của view mới được ghi sau 46621 ms kể từ lúc dừng lãnh đạo:
+  khối 8: 4 giao dịch, 4223 byte dữ liệu
+    mã băm đầu khối aed83eb4584f..., mã băm khối trước 4b2974b8a20a..., mã băm dữ liệu 536c80743c99...
+    3 chữ ký, của các nút có mã số: 4 (chữ ký 70 byte, nonce 24 byte); 3 (chữ ký 71 byte, nonce 24 byte); 2 (chữ ký 71 byte, nonce 24 byte)
+    siêu dữ liệu SIGNATURES dài 324 byte
+    last_config 0; SmartBFT: view_id 3, latest_sequence 8, decisions_in_view 0, black_list []
+nhật ký của nút 2:
+  13:39:10.961 startView: Starting view with number 0, sequence 8, and decisions 7 channel=kenh7
+  13:39:31.953 followerTick: Heartbeat timeout (20s) from 1 expired; last heartbeat was observed 20.999990022s ago 
+  channel=kenh7
+  13:39:31.953 OnHeartbeatTimeout: Heartbeat timeout expired, complaining about leader: 1 channel=kenh7
+  13:39:49.960 ChangeRole: Changing to follower role, current view: 3, current leader: 4 channel=kenh7
+  13:39:49.960 startView: Starting view with number 3, sequence 8, and decisions 0 channel=kenh7

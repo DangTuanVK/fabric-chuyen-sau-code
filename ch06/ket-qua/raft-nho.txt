@@ -1,0 +1,26 @@
+Bước 1: S1 hết thời hạn bầu cử trước, ứng cử ở nhiệm kỳ 1
+    S2 bỏ phiếu cho S1 (nhiệm kỳ 1, nhật ký ứng viên: chỉ số 0, nhiệm kỳ 0)
+    S3 bỏ phiếu cho S1 (nhiệm kỳ 1, nhật ký ứng viên: chỉ số 0, nhiệm kỳ 0)
+Bước 2: S1 nhận hai lệnh x, y; sao chép x tới cả hai, y mới tới S2
+Trạng thái sau bước 2:
+  S1: nhiệm kỳ 1, leader    nhật ký [1:x 1:y], cam kết tới 2
+  S2: nhiệm kỳ 1, follower  nhật ký [1:x 1:y], cam kết tới 1
+  S3: nhiệm kỳ 1, follower  nhật ký [1:x], cam kết tới 1
+Bước 3: S1 nhận lệnh z, chưa kịp gửi thì bị cô lập; S3 ứng cử ở nhiệm kỳ 2
+    S2 từ chối S3 (nhiệm kỳ 2, nhật ký ứng viên: chỉ số 1, nhiệm kỳ 1)
+Bước 4: S2 ứng cử ở nhiệm kỳ 3
+    S3 bỏ phiếu cho S2 (nhiệm kỳ 3, nhật ký ứng viên: chỉ số 2, nhiệm kỳ 1)
+Trạng thái sau bước 4:
+  S1: nhiệm kỳ 1, leader    nhật ký [1:x 1:y 1:z], cam kết tới 2
+  S2: nhiệm kỳ 3, leader    nhật ký [1:x 1:y], cam kết tới 1
+  S3: nhiệm kỳ 3, follower  nhật ký [1:x], cam kết tới 1
+Bước 5: S2 nhận lệnh w, sao chép tới S3 (ba vòng: lùi một bước, gửi y và w, báo chỉ số cam kết)
+Trạng thái sau bước 5:
+  S1: nhiệm kỳ 1, leader    nhật ký [1:x 1:y 1:z], cam kết tới 2
+  S2: nhiệm kỳ 3, leader    nhật ký [1:x 1:y 3:w], cam kết tới 3
+  S3: nhiệm kỳ 3, follower  nhật ký [1:x 1:y 3:w], cam kết tới 3
+Bước 6: S1 nối lại, nhận AppendEntries của S2 (lặp tới khi khớp)
+Trạng thái sau bước 6:
+  S1: nhiệm kỳ 3, follower  nhật ký [1:x 1:y 3:w], cam kết tới 3
+  S2: nhiệm kỳ 3, leader    nhật ký [1:x 1:y 3:w], cam kết tới 3
+  S3: nhiệm kỳ 3, follower  nhật ký [1:x 1:y 3:w], cam kết tới 3

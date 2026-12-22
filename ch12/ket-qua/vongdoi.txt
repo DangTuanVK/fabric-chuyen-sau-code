@@ -1,0 +1,15 @@
+$ sachud gui TaoLo lo1 cà phê nông trại A
+  txid 3ccceb1c...  Endorse 15 ms, Submit 3 ms, CommitStatus 2003 ms
+  trả về "đã tạo lo1"; khối 5, mã kiểm tra VALID
+$ sachud gui LoHang:ChuyenLo lo1 nhà rang B
+  txid bda7dfea...  Endorse 12 ms, Submit 1 ms, CommitStatus 2003 ms
+  trả về "nông trại A -> nhà rang B"; khối 6, mã kiểm tra VALID
+$ sachud gui chuyenLo lo1 cửa hàng C
+  txid 6193a5f2...  Endorse 8 ms, Submit 1 ms, CommitStatus 2003 ms
+  trả về "nhà rang B -> cửa hàng C"; khối 7, mã kiểm tra VALID
+$ sachud hoi XemLo lo1
+  Evaluate 6 ms: {"ma":"lo1","sanPham":"cà phê","chu":"cửa hàng C"}
+$ sachud hoi LichSu lo1
+  Evaluate 6 ms: cửa hàng C(tx 6193a5f2) <- nhà rang B(tx bda7dfea) <- nông trại A(tx 3ccceb1c)
+$ sachud hoi LoCuaChu cửa hàng C
+  Evaluate 6 ms: lo1

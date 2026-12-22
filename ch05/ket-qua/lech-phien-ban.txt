@@ -1,0 +1,24 @@
+1. Peer của Org1 chứng thực (chiều cao sổ cái 7):
+  Payload         183 byte, SHA-256 bắt đầu bằng 0bf78bdd
+  ProposalResponsePayload: proposal_hash 403f2a34..., ChaincodeAction 146 byte
+      đọc  "a"                                phiên bản (5, 0)
+      đọc  "b"                                phiên bản (6, 0)
+      ghi  "a"                                = "90"
+      ghi  "b"                                = "210"
+2. Một giao dịch khác ghi lại khóa b với cùng giá trị 200:
+  Submit và CommitStatus: khối 7, mã kiểm tra VALID
+3. Peer của Org2 chứng thực cùng đề nghị (chiều cao sổ cái 8):
+  Payload         183 byte, SHA-256 bắt đầu bằng 4b1914fb
+  ProposalResponsePayload: proposal_hash 403f2a34..., ChaincodeAction 146 byte
+      đọc  "a"                                phiên bản (5, 0)
+      đọc  "b"                                phiên bản (7, 0)
+      ghi  "a"                                = "90"
+      ghi  "b"                                = "210"
+4. Ghép giao dịch từ hai phản hồi:
+  CreateSignedTx: lỗi: ProposalResponsePayloads do not match (base64): 
+'CiBAPyo03z4iA+qvhIUbD6fAVR1hvx6QG4G19gneWnx12BKSAQpuEjkKCl9saWZlY3ljbGUSKwopCiNuYW1lc3BhY2VzL2ZpZWxkcy9zb3RhaXNhbi9TZ
+XF1ZW5jZRICCAQSMQoIc290YWlzYW4SJQoHCgFhEgIIBQoHCgFiEgIIBxoHCgFhGgI5MBoICgFiGgMyMTAaDwjIARoKYT05MCBiPTIxMCIPEghzb3RhaXN
+hbhoDMS4w' vs 
+'CiBAPyo03z4iA+qvhIUbD6fAVR1hvx6QG4G19gneWnx12BKSAQpuEjkKCl9saWZlY3ljbGUSKwopCiNuYW1lc3BhY2VzL2ZpZWxkcy9zb3RhaXNhbi9TZ
+XF1ZW5jZRICCAQSMQoIc290YWlzYW4SJQoHCgFhEgIIBQoHCgFiEgIIBhoHCgFhGgI5MBoICgFiGgMyMTAaDwjIARoKYT05MCBiPTIxMCIPEghzb3RhaXN
+hbhoDMS4w'

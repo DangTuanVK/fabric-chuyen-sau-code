@@ -1,0 +1,69 @@
+policies EvaluateSignedData -> == Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Writers ==
+policies EvaluateSignedData -> This is an implicit meta policy, it will trigger other policy evaluations, whose failures may be benign
+policies EvaluateSignedData -> == Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Orderer/Writers ==
+policies EvaluateSignedData -> This is an implicit meta policy, it will trigger other policy evaluations, whose failures may be benign
+policies EvaluateSignedData -> == Evaluating *cauthdsl.policy Policy /Channel/Orderer/OrdererOrg/Writers ==
+policies SignatureSetToValidIdentities -> signature for identity 0 validated
+cauthdsl func1 -> gate 1797636425025691605 evaluation starts
+cauthdsl func2 -> signed by 0 principal evaluation starts (used [false])
+cauthdsl func2 -> processing identity 0 - &{Org1MSP 155c2e95631553f8b3d8be6b78fcfeec59c6533f28c3b0bd0c481768819c1c03}
+cauthdsl func2 -> identity 0 does not satisfy principal: the identity is a member of a different MSP (expected OrdererMSP, got Org1MSP)
+cauthdsl func2 -> principal evaluation fails
+cauthdsl func1 -> gate 1797636425025691605 evaluation fails
+policies EvaluateSignedData -> Signature set did not satisfy policy /Channel/Orderer/OrdererOrg/Writers
+policies EvaluateSignedData -> == Done Evaluating *cauthdsl.policy Policy /Channel/Orderer/OrdererOrg/Writers
+policies func1 -> Evaluation Failed: Only 0 policies were satisfied, but needed 1 of [ OrdererOrg/Writers ]
+policies EvaluateSignedData -> Signature set did not satisfy policy /Channel/Orderer/Writers
+policies EvaluateSignedData -> == Done Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Orderer/Writers
+policies EvaluateSignedData -> == Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Application/Writers ==
+policies EvaluateSignedData -> This is an implicit meta policy, it will trigger other policy evaluations, whose failures may be benign
+policies EvaluateSignedData -> == Evaluating *cauthdsl.policy Policy /Channel/Application/Org3MSP/Writers ==
+policies SignatureSetToValidIdentities -> signature for identity 0 validated
+cauthdsl func1 -> gate 1797636425025957577 evaluation starts
+cauthdsl func2 -> signed by 0 principal evaluation starts (used [false])
+cauthdsl func2 -> processing identity 0 - &{Org1MSP 155c2e95631553f8b3d8be6b78fcfeec59c6533f28c3b0bd0c481768819c1c03}
+cauthdsl func2 -> identity 0 does not satisfy principal: the identity is a member of a different MSP (expected Org3MSP, got Org1MSP)
+cauthdsl func2 -> principal evaluation fails
+cauthdsl func2 -> signed by 1 principal evaluation starts (used [false])
+cauthdsl func2 -> processing identity 0 - &{Org1MSP 155c2e95631553f8b3d8be6b78fcfeec59c6533f28c3b0bd0c481768819c1c03}
+cauthdsl func2 -> identity 0 does not satisfy principal: the identity is a member of a different MSP (expected Org3MSP, got Org1MSP)
+cauthdsl func2 -> principal evaluation fails
+cauthdsl func1 -> gate 1797636425025957577 evaluation fails
+policies EvaluateSignedData -> Signature set did not satisfy policy /Channel/Application/Org3MSP/Writers
+policies EvaluateSignedData -> == Done Evaluating *cauthdsl.policy Policy /Channel/Application/Org3MSP/Writers
+policies EvaluateSignedData -> == Evaluating *cauthdsl.policy Policy /Channel/Application/Org1MSP/Writers ==
+policies SignatureSetToValidIdentities -> signature for identity 0 validated
+cauthdsl func1 -> gate 1797636425026176156 evaluation starts
+cauthdsl func2 -> signed by 0 principal evaluation starts (used [false])
+cauthdsl func2 -> processing identity 0 - &{Org1MSP 155c2e95631553f8b3d8be6b78fcfeec59c6533f28c3b0bd0c481768819c1c03}
+cauthdsl func2 -> principal evaluation succeeds for identity 0
+cauthdsl func2 -> signed by 1 principal evaluation starts (used [true])
+cauthdsl func2 -> skipping identity 0 because it has already been used
+cauthdsl func2 -> principal evaluation fails
+cauthdsl func1 -> gate 1797636425026176156 evaluation succeeds
+policies EvaluateSignedData -> Signature set satisfies policy /Channel/Application/Org1MSP/Writers
+policies EvaluateSignedData -> == Done Evaluating *cauthdsl.policy Policy /Channel/Application/Org1MSP/Writers
+policies EvaluateSignedData -> Signature set satisfies policy /Channel/Application/Writers
+policies EvaluateSignedData -> == Done Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Application/Writers
+policies EvaluateSignedData -> Signature set satisfies policy /Channel/Writers
+policies EvaluateSignedData -> == Done Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Writers
+policies Manager -> Manager Channel looking up path [Orderer]
+policies Manager -> Manager Channel has managers Orderer
+policies Manager -> Manager Channel has managers Application
+policies Manager -> Manager Channel/Orderer looking up path []
+policies Manager -> Manager Channel/Orderer has managers OrdererOrg
+policies EvaluateSignedData -> == Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Orderer/Admins ==
+policies EvaluateSignedData -> This is an implicit meta policy, it will trigger other policy evaluations, whose failures may be benign
+policies EvaluateSignedData -> == Evaluating *cauthdsl.policy Policy /Channel/Orderer/OrdererOrg/Admins ==
+policies SignatureSetToValidIdentities -> signature for identity 0 validated
+cauthdsl func1 -> gate 1797636425026740025 evaluation starts
+cauthdsl func2 -> signed by 0 principal evaluation starts (used [false])
+cauthdsl func2 -> processing identity 0 - &{Org1MSP 155c2e95631553f8b3d8be6b78fcfeec59c6533f28c3b0bd0c481768819c1c03}
+cauthdsl func2 -> identity 0 does not satisfy principal: the identity is a member of a different MSP (expected OrdererMSP, got Org1MSP)
+cauthdsl func2 -> principal evaluation fails
+cauthdsl func1 -> gate 1797636425026740025 evaluation fails
+policies EvaluateSignedData -> Signature set did not satisfy policy /Channel/Orderer/OrdererOrg/Admins
+policies EvaluateSignedData -> == Done Evaluating *cauthdsl.policy Policy /Channel/Orderer/OrdererOrg/Admins
+policies func1 -> Evaluation Failed: Only 0 policies were satisfied, but needed 1 of [ OrdererOrg/Admins ]
+policies EvaluateSignedData -> Signature set did not satisfy policy /Channel/Orderer/Admins
+policies EvaluateSignedData -> == Done Evaluating *policies.ImplicitMetaPolicy Policy /Channel/Orderer/Admins

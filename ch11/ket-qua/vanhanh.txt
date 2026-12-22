@@ -1,0 +1,14 @@
+== GET peer /healthz
+{"status":"OK","time":"2026-12-21T21:02:47.426745754+07:00"}  [HTTP 200]
+== GET peer /version
+{"CommitSHA":"86c1172be","Version":"v3.1.5"}  [HTTP 200]
+== GET peer /logspec
+{"spec":"grpc=error:info"}
+  [HTTP 200]
+== PUT peer /logspec {"spec":"gossip=debug:info"}
+  [HTTP 204]
+== GET peer /logspec
+{"spec":"gossip=debug:info"}
+  [HTTP 200]
+== GET nút sắp thứ tự /healthz
+{"status":"OK","time":"2026-12-21T21:02:47.444880972+07:00"}  [HTTP 200]

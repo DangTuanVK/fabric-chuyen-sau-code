@@ -1,0 +1,11 @@
+$ sachud dongthoi -n 8 ChuyenLo lo1 chủ %d
+  7 giao dịch: MVCC_READ_CONFLICT
+  1 giao dịch: VALID
+  khối 8 chứa 8 giao dịch của lượt này
+$ sachud hoi XemLo lo1
+  Evaluate 5 ms: {"ma":"lo1","sanPham":"cà phê","chu":"chủ 2"}
+$ sachud dongthoi -n 8 TaoLo lo-moi-%d ca cao nông trại A
+  8 giao dịch: VALID
+  khối 9 chứa 8 giao dịch của lượt này
+$ sachud hoi LoCuaChu nông trại A
+  Evaluate 6 ms: lo-moi-0,lo-moi-1,lo-moi-2,lo-moi-3,lo-moi-4,lo-moi-5,lo-moi-6,lo-moi-7

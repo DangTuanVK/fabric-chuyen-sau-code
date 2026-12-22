@@ -1,0 +1,19 @@
+set b 1, chỉ peer của Org1 chứng thực (chính sách mặc định: đa số tổ chức):
+  txid [...643120fe] committed with status (ENDORSEMENT_POLICY_FAILURE) at 127.0.0.1:17051
+  Error: transaction invalidated with status (ENDORSEMENT_POLICY_FAILURE) - proposal response: <nil>
+get b: []
+Org1$ approveformyorg --sequence 2 --signature-policy "OR('Org1MSP.peer')"
+txid [...e4ef5a47] committed with status (VALID) at 127.0.0.1:17051
+Org2$ approveformyorg --sequence 2 (cùng chính sách)
+txid [...cfc9be35] committed with status (VALID) at 127.0.0.1:17061
+Org1$ commit --sequence 2
+txid [...f7f3c62b] committed with status (VALID) at 127.0.0.1:17051
+txid [...f7f3c62b] committed with status (VALID) at 127.0.0.1:17061
+Org1$ querycommitted
+Version: 1.0, Sequence: 2, Endorsement Plugin: escc, Validation Plugin: vscc, Approvals: [Org1MSP: true, Org2MSP: 
+true]
+set b 1, chỉ peer của Org1 chứng thực (chính sách mới):
+  txid [...59fe9f05] committed with status (VALID) at 127.0.0.1:17051
+  Chaincode invoke successful. result: status:200
+get b: [1]
+số lần tiến trình chaincode của Org1 được khởi động: 1

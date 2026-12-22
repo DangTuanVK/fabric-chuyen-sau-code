@@ -1,0 +1,8 @@
+KETQUA BTL=3   khối=100 chiều cao nguồn=101 margin=10 -> kéo được=0, bị coi là đã xóa=1
+KETQUA BTL=10  khối=100 chiều cao nguồn=101 margin=10 -> kéo được=0, bị coi là đã xóa=1
+KETQUA BTL=11  khối=100 chiều cao nguồn=101 margin=10 -> kéo được=0, bị coi là đã xóa=1
+KETQUA BTL=12  khối=100 chiều cao nguồn=101 margin=10 -> kéo được=1, bị coi là đã xóa=0
+KETQUA BTL=100 khối=100 chiều cao nguồn=101 margin=10 -> kéo được=1, bị coi là đã xóa=0
+--- PASS: TestSachBTLNhoHonMargin
+PASS
+ok  	github.com/hyperledger/fabric/gossip/privdata
